@@ -1,10 +1,113 @@
 {
-  "fetched_at": "2026-11-29 05:10:32",
+  "fetched_at": "2026-11-29 05:20:35",
   "durations": {
     "最近1小時": {
       "period": {
-        "updatetime": "2026/11/29 05:08:54",
-        "timefrom": "2026/11/29 04:00",
+        "updatetime": "2026/11/29 05:20:12",
+        "timefrom": "2026/11/29 04:10",
+        "timeto": "2026/11/29 05:10"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": null,
+          "stations": []
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": null,
+          "stations": []
+        },
+        "屏東縣": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "01R04",
+              "name": "士文",
+              "location": "屏東縣春日鄉士文村65號(古華國小士文分校) - 第7河川分署"
+            }
+          ]
+        },
+        "宜蘭縣": {
+          "rain": null,
+          "stations": []
+        },
+        "花蓮縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "本日累積": {
+      "period": {
+        "updatetime": "2026/11/29 05:18:12",
+        "timefrom": "2026/11/29 00:00",
         "timeto": "2026/11/29 05:00"
       },
       "counties": {
@@ -69,105 +172,14 @@
           "stations": []
         },
         "屏東縣": {
-          "rain": null,
-          "stations": []
-        },
-        "宜蘭縣": {
-          "rain": null,
-          "stations": []
-        },
-        "花蓮縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺東縣": {
-          "rain": null,
-          "stations": []
-        },
-        "澎湖縣": {
-          "rain": null,
-          "stations": []
-        },
-        "金門縣": {
-          "rain": null,
-          "stations": []
-        },
-        "連江縣": {
-          "rain": null,
-          "stations": []
-        }
-      }
-    },
-    "本日累積": {
-      "period": {
-        "updatetime": "2026/11/29 04:57:31",
-        "timefrom": "2026/11/29 00:00",
-        "timeto": "2026/11/29 04:00"
-      },
-      "counties": {
-        "基隆市": {
-          "rain": null,
-          "stations": []
-        },
-        "新北市": {
-          "rain": null,
-          "stations": []
-        },
-        "臺北市": {
-          "rain": null,
-          "stations": []
-        },
-        "桃園市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹縣": {
-          "rain": null,
-          "stations": []
-        },
-        "苗栗縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺中市": {
-          "rain": null,
-          "stations": []
-        },
-        "彰化縣": {
-          "rain": null,
-          "stations": []
-        },
-        "南投縣": {
-          "rain": null,
-          "stations": []
-        },
-        "雲林縣": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義市": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺南市": {
-          "rain": null,
-          "stations": []
-        },
-        "高雄市": {
-          "rain": null,
-          "stations": []
-        },
-        "屏東縣": {
-          "rain": null,
-          "stations": []
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "01R04",
+              "name": "士文",
+              "location": "屏東縣春日鄉士文村65號(古華國小士文分校) - 第7河川分署"
+            }
+          ]
         },
         "宜蘭縣": {
           "rain": null,
@@ -203,9 +215,9 @@
     },
     "2日累積": {
       "period": {
-        "updatetime": "2026/11/29 04:57:31",
+        "updatetime": "2026/11/29 05:08:54",
         "timefrom": "2026/11/28 00:00",
-        "timeto": "2026/11/29 04:00"
+        "timeto": "2026/11/29 05:00"
       },
       "counties": {
         "基隆市": {
@@ -896,9 +908,9 @@
     },
     "5日累積": {
       "period": {
-        "updatetime": "2026/11/29 04:57:31",
+        "updatetime": "2026/11/29 05:08:54",
         "timefrom": "2026/11/25 00:00",
-        "timeto": "2026/11/29 04:00"
+        "timeto": "2026/11/29 05:00"
       },
       "counties": {
         "基隆市": {
