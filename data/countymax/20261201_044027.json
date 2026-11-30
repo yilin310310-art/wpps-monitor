@@ -1,0 +1,924 @@
+{
+  "fetched_at": "2026-12-01 04:40:31",
+  "durations": {
+    "最近1小時": {
+      "period": {
+        "updatetime": "2026/12/01 04:27:11",
+        "timefrom": "2026/12/01 03:20",
+        "timeto": "2026/12/01 04:20"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": null,
+          "stations": []
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": null,
+          "stations": []
+        },
+        "屏東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "宜蘭縣": {
+          "rain": null,
+          "stations": []
+        },
+        "花蓮縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "本日累積": {
+      "period": {
+        "updatetime": "2026/12/01 04:37:14",
+        "timefrom": "2026/12/01 00:00",
+        "timeto": "2026/12/01 04:30"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": null,
+          "stations": []
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": null,
+          "stations": []
+        },
+        "屏東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "宜蘭縣": {
+          "rain": null,
+          "stations": []
+        },
+        "花蓮縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "2日累積": {
+      "period": {
+        "updatetime": "2026/12/01 04:37:14",
+        "timefrom": "2026/11/30 00:00",
+        "timeto": "2026/12/01 04:30"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": null,
+          "stations": []
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": null,
+          "stations": []
+        },
+        "屏東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "宜蘭縣": {
+          "rain": null,
+          "stations": []
+        },
+        "花蓮縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "81T9J",
+              "name": "鳳義坑",
+              "location": "花蓮縣鳳林鎮鳳義里 - 農村水保署"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C2SD8",
+              "name": "再來山",
+              "location": "臺東縣長濱鄉忠勇村"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "3日累積": {
+      "period": {
+        "updatetime": "2026/12/01 04:37:14",
+        "timefrom": "2026/11/29 00:00",
+        "timeto": "2026/12/01 04:30"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C1A9N",
+              "name": "四十份",
+              "location": "新北市新店區北宜公路(文山事業區4林班)"
+            },
+            {
+              "id": "CAA99",
+              "name": "國一N039K",
+              "location": "新北市泰山區國道1號北向39.5k"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "O1N1A",
+              "name": "大竹坑",
+              "location": "臺南市南化區關山里大竹坑(43林班) - 第6河川分署"
+            }
+          ]
+        },
+        "高雄市": {
+          "rain": null,
+          "stations": []
+        },
+        "屏東縣": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "01R04",
+              "name": "士文",
+              "location": "屏東縣春日鄉士文村65號(古華國小士文分校) - 第7河川分署"
+            }
+          ]
+        },
+        "宜蘭縣": {
+          "rain": null,
+          "stations": []
+        },
+        "花蓮縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "81T9J",
+              "name": "鳳義坑",
+              "location": "花蓮縣鳳林鎮鳳義里 - 農村水保署"
+            },
+            {
+              "id": "C0T9F",
+              "name": "水璉",
+              "location": "花蓮縣壽豐鄉水璉村"
+            },
+            {
+              "id": "C1T97",
+              "name": "大農",
+              "location": "花蓮縣光復鄉大農段691地號(花蓮糖廠大農農場)"
+            },
+            {
+              "id": "C1Z03",
+              "name": "紅葉",
+              "location": "花蓮縣萬榮鄉(紅葉村教堂附近)"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "O1S68",
+              "name": "金針山",
+              "location": "臺東縣金峰鄉金山段125地號 - 第8河川分署"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "4日累積": {
+      "period": {
+        "updatetime": "2026/12/01 04:37:14",
+        "timefrom": "2026/11/28 00:00",
+        "timeto": "2026/12/01 04:30"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0B06",
+              "name": "暖暖",
+              "location": "基隆市暖暖區東碇路15號(暖暖運動公園)"
+            },
+            {
+              "id": "CAB01",
+              "name": "國一S001K",
+              "location": "基隆市安樂區國道1號南向1K"
+            },
+            {
+              "id": "CAB02",
+              "name": "國一S006K",
+              "location": "基隆市七堵區國道1號南向6.85K"
+            },
+            {
+              "id": "CAB03",
+              "name": "國三S004K",
+              "location": "基隆市七堵區國道3號南向4.11K"
+            }
+          ]
+        },
+        "新北市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0A53",
+              "name": "坪林",
+              "location": "新北市坪林區"
+            },
+            {
+              "id": "C1A76",
+              "name": "坪林交控",
+              "location": "新北市坪林區坪雙路一段52號 -"
+            },
+            {
+              "id": "C1A9N",
+              "name": "四十份",
+              "location": "新北市新店區北宜公路(文山事業區4林班)"
+            },
+            {
+              "id": "L1A80",
+              "name": "翡翠水庫碧湖",
+              "location": "新北市坪林區石曹里 - 翡翠水庫"
+            },
+            {
+              "id": "CAA99",
+              "name": "國一N039K",
+              "location": "新北市泰山區國道1號北向39.5k"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0C79",
+              "name": "東眼山",
+              "location": "桃園市復興區東眼山段93地號"
+            }
+          ]
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "01D19",
+              "name": "鳥嘴山",
+              "location": "新竹縣尖石鄉新樂村煤源 - 第2河川分署"
+            }
+          ]
+        },
+        "苗栗縣": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "C1E48",
+              "name": "鳳美",
+              "location": "苗栗縣南庄鄉東河村24鄰石門1號(往鹿場方向)"
+            }
+          ]
+        },
+        "臺中市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0F9Z",
+              "name": "雪山東峰",
+              "location": "臺中市和平區(雪山東峰停機坪旁)"
+            }
+          ]
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "00H81",
+              "name": "惠蓀(2)",
+              "location": "南投縣仁愛鄉新生村山林巷1號(中興大學惠蓀林場) - 第3河川分署"
+            }
+          ]
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "O1N1A",
+              "name": "大竹坑",
+              "location": "臺南市南化區關山里大竹坑(43林班) - 第6河川分署"
+            }
+          ]
+        },
+        "高雄市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "01V07",
+              "name": "天池",
+              "location": "高雄市桃源區梅山里(天池工作站) - 第7河川分署"
+            },
+            {
+              "id": "C1V19",
+              "name": "南天池",
+              "location": "高雄市桃源區(長青祠旁之步道步行約50分鐘)"
+            }
+          ]
+        },
+        "屏東縣": {
+          "rain": "8.0",
+          "stations": [
+            {
+              "id": "01R00",
+              "name": "壽卡",
+              "location": "屏東縣獅子鄉草埔村 - 第7河川分署"
+            }
+          ]
+        },
+        "宜蘭縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0UA4",
+              "name": "西德山",
+              "location": "宜蘭縣南澳鄉安平坑林道(力霸產業道路)附近山區(南澳事業區28林班)"
+            },
+            {
+              "id": "C1U84",
+              "name": "東澳嶺",
+              "location": "宜蘭縣南澳鄉(東澳嶺營區)"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": "20.0",
+          "stations": [
+            {
+              "id": "01T66",
+              "name": "馬太安",
+              "location": "花蓮縣萬榮鄉林道16K(馬錫山) - 第9河川分署"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": "12.0",
+          "stations": [
+            {
+              "id": "O1S68",
+              "name": "金針山",
+              "location": "臺東縣金峰鄉金山段125地號 - 第8河川分署"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "5日累積": {
+      "period": {
+        "updatetime": "2026/12/01 04:37:14",
+        "timefrom": "2026/11/27 00:00",
+        "timeto": "2026/12/01 04:30"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0B01",
+              "name": "七堵",
+              "location": "基隆市七堵區東新街22號(基隆商工樓頂)"
+            },
+            {
+              "id": "C0B06",
+              "name": "暖暖",
+              "location": "基隆市暖暖區東碇路15號(暖暖運動公園)"
+            },
+            {
+              "id": "CAB01",
+              "name": "國一S001K",
+              "location": "基隆市安樂區國道1號南向1K"
+            },
+            {
+              "id": "CAB02",
+              "name": "國一S006K",
+              "location": "基隆市七堵區國道1號南向6.85K"
+            },
+            {
+              "id": "CAB03",
+              "name": "國三S004K",
+              "location": "基隆市七堵區國道3號南向4.11K"
+            }
+          ]
+        },
+        "新北市": {
+          "rain": "2.5",
+          "stations": [
+            {
+              "id": "L1A81",
+              "name": "九芎根",
+              "location": "新北市石碇區碧山里 - 翡翠水庫"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "A1AD7",
+              "name": "茶製場",
+              "location": "臺北市南港區舊莊街二段(茶葉製造示範場停車場) - 北市府大地工程處"
+            }
+          ]
+        },
+        "桃園市": {
+          "rain": "1.5",
+          "stations": [
+            {
+              "id": "C0C79",
+              "name": "東眼山",
+              "location": "桃園市復興區東眼山段93地號"
+            }
+          ]
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": "2.0",
+          "stations": [
+            {
+              "id": "C1D40",
+              "name": "鳥嘴山",
+              "location": "新竹縣尖石鄉(新樂村復興礦場)"
+            }
+          ]
+        },
+        "苗栗縣": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "01E08",
+              "name": "松安",
+              "location": "苗栗縣泰安鄉梅園村 - 第3河川分署"
+            },
+            {
+              "id": "C1E48",
+              "name": "鳳美",
+              "location": "苗栗縣南庄鄉東河村24鄰石門1號(往鹿場方向)"
+            },
+            {
+              "id": "C0E96",
+              "name": "觀霧分站",
+              "location": "苗栗縣泰安鄉觀霧段55-1地號"
+            }
+          ]
+        },
+        "臺中市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "01F35",
+              "name": "水利署雪嶺",
+              "location": "臺中市和平區(小雪山山莊) - 第3河川分署"
+            },
+            {
+              "id": "C0FA7",
+              "name": "大雪山埡口",
+              "location": "臺中市和平區小雪山段36地號"
+            },
+            {
+              "id": "C0FA8",
+              "name": "小雪山天池",
+              "location": "臺中市和平區小雪山段3地號"
+            }
+          ]
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": "16.0",
+          "stations": [
+            {
+              "id": "C0H9A",
+              "name": "神木村",
+              "location": "南投縣信義鄉神木村(對高岳營林區29林班444號、神木工作分站後山)"
+            }
+          ]
+        },
+        "雲林縣": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "01J97",
+              "name": "草嶺(2)",
+              "location": "雲林縣古坑鄉草嶺村(永利賓館) - 第4河川分署"
+            },
+            {
+              "id": "C2K61",
+              "name": "草嶺石壁",
+              "location": "雲林縣古坑鄉草嶺村石壁70號"
+            }
+          ]
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": "1.5",
+          "stations": [
+            {
+              "id": "81M68",
+              "name": "太和村",
+              "location": "嘉義縣梅山鄉太和村 - 農村水保署"
+            }
+          ]
+        },
+        "臺南市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "O1N1A",
+              "name": "大竹坑",
+              "location": "臺南市南化區關山里大竹坑(43林班) - 第6河川分署"
+            }
+          ]
+        },
+        "高雄市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "01V07",
+              "name": "天池",
+              "location": "高雄市桃源區梅山里(天池工作站) - 第7河川分署"
+            },
+            {
+              "id": "46902",
+              "name": "南沙島",
+              "location": "高雄市旗津區819號(太平島)"
+            },
+            {
+              "id": "C1V19",
+              "name": "南天池",
+              "location": "高雄市桃源區(長青祠旁之步道步行約50分鐘)"
+            }
+          ]
+        },
+        "屏東縣": {
+          "rain": "8.0",
+          "stations": [
+            {
+              "id": "01R00",
+              "name": "壽卡",
+              "location": "屏東縣獅子鄉草埔村 - 第7河川分署"
+            }
+          ]
+        },
+        "宜蘭縣": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "C1U84",
+              "name": "東澳嶺",
+              "location": "宜蘭縣南澳鄉(東澳嶺營區)"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": "23.0",
+          "stations": [
+            {
+              "id": "01T66",
+              "name": "馬太安",
+              "location": "花蓮縣萬榮鄉林道16K(馬錫山) - 第9河川分署"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": "15.5",
+          "stations": [
+            {
+              "id": "C1SA5",
+              "name": "利嘉林道",
+              "location": "臺東縣卑南鄉利嘉林道17K處"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    }
+  },
+  "errors": {}
+}
