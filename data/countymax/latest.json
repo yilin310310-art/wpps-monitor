@@ -1,108 +1,11 @@
 {
-  "fetched_at": "2026-12-02 05:30:42",
+  "fetched_at": "2026-12-02 05:40:35",
   "durations": {
     "最近1小時": {
       "period": {
-        "updatetime": "2026/12/02 05:27:10",
-        "timefrom": "2026/12/02 04:20",
-        "timeto": "2026/12/02 05:20"
-      },
-      "counties": {
-        "基隆市": {
-          "rain": null,
-          "stations": []
-        },
-        "新北市": {
-          "rain": null,
-          "stations": []
-        },
-        "臺北市": {
-          "rain": null,
-          "stations": []
-        },
-        "桃園市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹縣": {
-          "rain": null,
-          "stations": []
-        },
-        "苗栗縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺中市": {
-          "rain": null,
-          "stations": []
-        },
-        "彰化縣": {
-          "rain": null,
-          "stations": []
-        },
-        "南投縣": {
-          "rain": null,
-          "stations": []
-        },
-        "雲林縣": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義市": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺南市": {
-          "rain": null,
-          "stations": []
-        },
-        "高雄市": {
-          "rain": null,
-          "stations": []
-        },
-        "屏東縣": {
-          "rain": null,
-          "stations": []
-        },
-        "宜蘭縣": {
-          "rain": null,
-          "stations": []
-        },
-        "花蓮縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺東縣": {
-          "rain": null,
-          "stations": []
-        },
-        "澎湖縣": {
-          "rain": null,
-          "stations": []
-        },
-        "金門縣": {
-          "rain": null,
-          "stations": []
-        },
-        "連江縣": {
-          "rain": null,
-          "stations": []
-        }
-      }
-    },
-    "本日累積": {
-      "period": {
-        "updatetime": "2026/12/02 05:26:27",
-        "timefrom": "2026/12/02 00:00",
-        "timeto": "2026/12/02 05:20"
+        "updatetime": "2026/12/02 05:37:11",
+        "timefrom": "2026/12/02 04:30",
+        "timeto": "2026/12/02 05:30"
       },
       "counties": {
         "基隆市": {
@@ -201,11 +104,114 @@
         }
       }
     },
+    "本日累積": {
+      "period": {
+        "updatetime": "2026/12/02 05:37:11",
+        "timefrom": "2026/12/02 00:00",
+        "timeto": "2026/12/02 05:30"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": null,
+          "stations": []
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": null,
+          "stations": []
+        },
+        "屏東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "宜蘭縣": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "C0U95",
+              "name": "鶯子嶺",
+              "location": "宜蘭縣頭城鎮(鶯子嶺通信站區內)"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
     "2日累積": {
       "period": {
-        "updatetime": "2026/12/02 05:27:10",
+        "updatetime": "2026/12/02 05:37:11",
         "timefrom": "2026/12/01 00:00",
-        "timeto": "2026/12/02 05:20"
+        "timeto": "2026/12/02 05:30"
       },
       "counties": {
         "基隆市": {
@@ -297,7 +303,7 @@
           ]
         },
         "宜蘭縣": {
-          "rain": "1.5",
+          "rain": "2.0",
           "stations": [
             {
               "id": "C0U95",
@@ -357,9 +363,9 @@
     },
     "3日累積": {
       "period": {
-        "updatetime": "2026/12/02 05:27:10",
+        "updatetime": "2026/12/02 05:37:11",
         "timefrom": "2026/11/30 00:00",
-        "timeto": "2026/12/02 05:20"
+        "timeto": "2026/12/02 05:30"
       },
       "counties": {
         "基隆市": {
@@ -451,7 +457,7 @@
           ]
         },
         "宜蘭縣": {
-          "rain": "1.5",
+          "rain": "2.0",
           "stations": [
             {
               "id": "C0U95",
@@ -521,9 +527,9 @@
     },
     "4日累積": {
       "period": {
-        "updatetime": "2026/12/02 05:27:10",
+        "updatetime": "2026/12/02 05:37:11",
         "timefrom": "2026/11/29 00:00",
-        "timeto": "2026/12/02 05:20"
+        "timeto": "2026/12/02 05:30"
       },
       "counties": {
         "基隆市": {
@@ -632,7 +638,7 @@
           ]
         },
         "宜蘭縣": {
-          "rain": "1.5",
+          "rain": "2.0",
           "stations": [
             {
               "id": "C0U95",
@@ -712,9 +718,9 @@
     },
     "5日累積": {
       "period": {
-        "updatetime": "2026/12/02 05:27:10",
+        "updatetime": "2026/12/02 05:37:11",
         "timefrom": "2026/11/28 00:00",
-        "timeto": "2026/12/02 05:20"
+        "timeto": "2026/12/02 05:30"
       },
       "counties": {
         "基隆市": {
@@ -862,7 +868,7 @@
           ]
         },
         "宜蘭縣": {
-          "rain": "1.5",
+          "rain": "2.0",
           "stations": [
             {
               "id": "C0U95",
