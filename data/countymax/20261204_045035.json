@@ -1,0 +1,867 @@
+{
+  "fetched_at": "2026-12-04 04:50:40",
+  "durations": {
+    "最近1小時": {
+      "period": {
+        "updatetime": "2026/12/04 04:47:11",
+        "timefrom": "2026/12/04 03:40",
+        "timeto": "2026/12/04 04:40"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0AH3",
+              "name": "五分山",
+              "location": "新北市瑞芳區靜安路四段1巷1號(五分山雷達站旁)"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": null,
+          "stations": []
+        },
+        "屏東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "宜蘭縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0U95",
+              "name": "鶯子嶺",
+              "location": "宜蘭縣頭城鎮(鶯子嶺通信站區內)"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺東縣": {
+          "rain": "2.0",
+          "stations": [
+            {
+              "id": "46762",
+              "name": "蘭嶼",
+              "location": "臺東縣蘭嶼鄉紅頭村2號"
+            },
+            {
+              "id": "C0S90",
+              "name": "蘭嶼高中",
+              "location": "臺東縣蘭嶼鄉椰油村37號(蘭嶼高中內)"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "本日累積": {
+      "period": {
+        "updatetime": "2026/12/04 04:47:11",
+        "timefrom": "2026/12/04 00:00",
+        "timeto": "2026/12/04 04:40"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0AH3",
+              "name": "五分山",
+              "location": "新北市瑞芳區靜安路四段1巷1號(五分山雷達站旁)"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": null,
+          "stations": []
+        },
+        "屏東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "宜蘭縣": {
+          "rain": "1.5",
+          "stations": [
+            {
+              "id": "C0U95",
+              "name": "鶯子嶺",
+              "location": "宜蘭縣頭城鎮(鶯子嶺通信站區內)"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺東縣": {
+          "rain": "5.5",
+          "stations": [
+            {
+              "id": "C0S90",
+              "name": "蘭嶼高中",
+              "location": "臺東縣蘭嶼鄉椰油村37號(蘭嶼高中內)"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "2日累積": {
+      "period": {
+        "updatetime": "2026/12/04 04:47:11",
+        "timefrom": "2026/12/03 00:00",
+        "timeto": "2026/12/04 04:40"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "81AH9",
+              "name": "信賢派出所",
+              "location": "新北市烏來區信褔11號 - 農村水保署"
+            },
+            {
+              "id": "C0AH3",
+              "name": "五分山",
+              "location": "新北市瑞芳區靜安路四段1巷1號(五分山雷達站旁)"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C2N18",
+              "name": "鹿陶洋",
+              "location": "臺南市楠西區鹿田里"
+            },
+            {
+              "id": "C2N19",
+              "name": "烏樹",
+              "location": "臺南市後壁區烏樹里"
+            }
+          ]
+        },
+        "高雄市": {
+          "rain": "1.5",
+          "stations": [
+            {
+              "id": "46902",
+              "name": "南沙島",
+              "location": "高雄市旗津區819號(太平島)"
+            }
+          ]
+        },
+        "屏東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "宜蘭縣": {
+          "rain": "3.0",
+          "stations": [
+            {
+              "id": "C0U95",
+              "name": "鶯子嶺",
+              "location": "宜蘭縣頭城鎮(鶯子嶺通信站區內)"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": "2.0",
+          "stations": [
+            {
+              "id": "01T67",
+              "name": "新東礦",
+              "location": "花蓮縣萬榮鄉西林村 - 第9河川分署"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": "7.5",
+          "stations": [
+            {
+              "id": "C0S90",
+              "name": "蘭嶼高中",
+              "location": "臺東縣蘭嶼鄉椰油村37號(蘭嶼高中內)"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "3日累積": {
+      "period": {
+        "updatetime": "2026/12/04 04:47:11",
+        "timefrom": "2026/12/02 00:00",
+        "timeto": "2026/12/04 04:40"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "81AH9",
+              "name": "信賢派出所",
+              "location": "新北市烏來區信褔11號 - 農村水保署"
+            },
+            {
+              "id": "C0AH3",
+              "name": "五分山",
+              "location": "新北市瑞芳區靜安路四段1巷1號(五分山雷達站旁)"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "81C70",
+              "name": "大艽芎古道",
+              "location": "桃園市大溪區大艽芎古道(湳仔溝停車場) - 農村水保署"
+            }
+          ]
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C2N18",
+              "name": "鹿陶洋",
+              "location": "臺南市楠西區鹿田里"
+            },
+            {
+              "id": "C2N19",
+              "name": "烏樹",
+              "location": "臺南市後壁區烏樹里"
+            }
+          ]
+        },
+        "高雄市": {
+          "rain": "4.5",
+          "stations": [
+            {
+              "id": "46902",
+              "name": "南沙島",
+              "location": "高雄市旗津區819號(太平島)"
+            }
+          ]
+        },
+        "屏東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "宜蘭縣": {
+          "rain": "4.0",
+          "stations": [
+            {
+              "id": "C0U95",
+              "name": "鶯子嶺",
+              "location": "宜蘭縣頭城鎮(鶯子嶺通信站區內)"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": "3.0",
+          "stations": [
+            {
+              "id": "O1T82",
+              "name": "太平國小",
+              "location": "花蓮縣卓溪鄉太平村1鄰2號 - 第9河川分署"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": "7.5",
+          "stations": [
+            {
+              "id": "C0S90",
+              "name": "蘭嶼高中",
+              "location": "臺東縣蘭嶼鄉椰油村37號(蘭嶼高中內)"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "4日累積": {
+      "period": {
+        "updatetime": "2026/12/04 04:47:11",
+        "timefrom": "2026/12/01 00:00",
+        "timeto": "2026/12/04 04:40"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "NUP49",
+              "name": "復興國小",
+              "location": "基隆市七堵區華新二路21號 - 第10河川分署"
+            }
+          ]
+        },
+        "新北市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "81AH9",
+              "name": "信賢派出所",
+              "location": "新北市烏來區信褔11號 - 農村水保署"
+            },
+            {
+              "id": "C0AH3",
+              "name": "五分山",
+              "location": "新北市瑞芳區靜安路四段1巷1號(五分山雷達站旁)"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "81C70",
+              "name": "大艽芎古道",
+              "location": "桃園市大溪區大艽芎古道(湳仔溝停車場) - 農村水保署"
+            }
+          ]
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0E82",
+              "name": "獅潭",
+              "location": "苗栗縣獅潭鄉(公所圖書館)"
+            }
+          ]
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C2N18",
+              "name": "鹿陶洋",
+              "location": "臺南市楠西區鹿田里"
+            },
+            {
+              "id": "C2N19",
+              "name": "烏樹",
+              "location": "臺南市後壁區烏樹里"
+            }
+          ]
+        },
+        "高雄市": {
+          "rain": "8.0",
+          "stations": [
+            {
+              "id": "46902",
+              "name": "南沙島",
+              "location": "高雄市旗津區819號(太平島)"
+            }
+          ]
+        },
+        "屏東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "宜蘭縣": {
+          "rain": "5.0",
+          "stations": [
+            {
+              "id": "C0U95",
+              "name": "鶯子嶺",
+              "location": "宜蘭縣頭城鎮(鶯子嶺通信站區內)"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": "3.0",
+          "stations": [
+            {
+              "id": "O1T82",
+              "name": "太平國小",
+              "location": "花蓮縣卓溪鄉太平村1鄰2號 - 第9河川分署"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": "7.5",
+          "stations": [
+            {
+              "id": "C0S90",
+              "name": "蘭嶼高中",
+              "location": "臺東縣蘭嶼鄉椰油村37號(蘭嶼高中內)"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": "18.0",
+          "stations": [
+            {
+              "id": "01W01",
+              "name": "望安",
+              "location": "澎湖縣望安鄉東安村73-16號(望安鄉公所宿舍) - 第6河川分署"
+            }
+          ]
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "5日累積": {
+      "period": {
+        "updatetime": "2026/12/04 04:47:11",
+        "timefrom": "2026/11/30 00:00",
+        "timeto": "2026/12/04 04:40"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "NUP49",
+              "name": "復興國小",
+              "location": "基隆市七堵區華新二路21號 - 第10河川分署"
+            }
+          ]
+        },
+        "新北市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "81AH9",
+              "name": "信賢派出所",
+              "location": "新北市烏來區信褔11號 - 農村水保署"
+            },
+            {
+              "id": "C0AH3",
+              "name": "五分山",
+              "location": "新北市瑞芳區靜安路四段1巷1號(五分山雷達站旁)"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "81C70",
+              "name": "大艽芎古道",
+              "location": "桃園市大溪區大艽芎古道(湳仔溝停車場) - 農村水保署"
+            }
+          ]
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0E82",
+              "name": "獅潭",
+              "location": "苗栗縣獅潭鄉(公所圖書館)"
+            }
+          ]
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C2N18",
+              "name": "鹿陶洋",
+              "location": "臺南市楠西區鹿田里"
+            },
+            {
+              "id": "C2N19",
+              "name": "烏樹",
+              "location": "臺南市後壁區烏樹里"
+            }
+          ]
+        },
+        "高雄市": {
+          "rain": "8.0",
+          "stations": [
+            {
+              "id": "46902",
+              "name": "南沙島",
+              "location": "高雄市旗津區819號(太平島)"
+            }
+          ]
+        },
+        "屏東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "宜蘭縣": {
+          "rain": "5.0",
+          "stations": [
+            {
+              "id": "C0U95",
+              "name": "鶯子嶺",
+              "location": "宜蘭縣頭城鎮(鶯子嶺通信站區內)"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": "3.0",
+          "stations": [
+            {
+              "id": "O1T82",
+              "name": "太平國小",
+              "location": "花蓮縣卓溪鄉太平村1鄰2號 - 第9河川分署"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": "7.5",
+          "stations": [
+            {
+              "id": "C0S90",
+              "name": "蘭嶼高中",
+              "location": "臺東縣蘭嶼鄉椰油村37號(蘭嶼高中內)"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": "18.0",
+          "stations": [
+            {
+              "id": "01W01",
+              "name": "望安",
+              "location": "澎湖縣望安鄉東安村73-16號(望安鄉公所宿舍) - 第6河川分署"
+            }
+          ]
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    }
+  },
+  "errors": {}
+}
