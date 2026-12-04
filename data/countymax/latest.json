@@ -1,10 +1,113 @@
 {
-  "fetched_at": "2026-12-05 05:20:32",
+  "fetched_at": "2026-12-05 05:30:44",
   "durations": {
     "最近1小時": {
       "period": {
-        "updatetime": "2026/12/05 05:19:11",
-        "timefrom": "2026/12/05 04:10",
+        "updatetime": "2026/12/05 05:27:12",
+        "timefrom": "2026/12/05 04:20",
+        "timeto": "2026/12/05 05:20"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": null,
+          "stations": []
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": null,
+          "stations": []
+        },
+        "屏東縣": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "C0R44",
+              "name": "大漢山",
+              "location": "屏東縣春日鄉(大漢山頂)"
+            }
+          ]
+        },
+        "宜蘭縣": {
+          "rain": null,
+          "stations": []
+        },
+        "花蓮縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "本日累積": {
+      "period": {
+        "updatetime": "2026/12/05 05:26:11",
+        "timefrom": "2026/12/05 00:00",
         "timeto": "2026/12/05 05:10"
       },
       "counties": {
@@ -69,115 +172,7 @@
           "stations": []
         },
         "屏東縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C0R44",
-              "name": "大漢山",
-              "location": "屏東縣春日鄉(大漢山頂)"
-            },
-            {
-              "id": "C0R71",
-              "name": "龍磐",
-              "location": "屏東縣恆春鎮恆春助航臺(NDB歸航臺)"
-            }
-          ]
-        },
-        "宜蘭縣": {
-          "rain": null,
-          "stations": []
-        },
-        "花蓮縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺東縣": {
-          "rain": null,
-          "stations": []
-        },
-        "澎湖縣": {
-          "rain": null,
-          "stations": []
-        },
-        "金門縣": {
-          "rain": null,
-          "stations": []
-        },
-        "連江縣": {
-          "rain": null,
-          "stations": []
-        }
-      }
-    },
-    "本日累積": {
-      "period": {
-        "updatetime": "2026/12/05 05:16:13",
-        "timefrom": "2026/12/05 00:00",
-        "timeto": "2026/12/05 05:00"
-      },
-      "counties": {
-        "基隆市": {
-          "rain": null,
-          "stations": []
-        },
-        "新北市": {
-          "rain": null,
-          "stations": []
-        },
-        "臺北市": {
-          "rain": null,
-          "stations": []
-        },
-        "桃園市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹縣": {
-          "rain": null,
-          "stations": []
-        },
-        "苗栗縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺中市": {
-          "rain": null,
-          "stations": []
-        },
-        "彰化縣": {
-          "rain": null,
-          "stations": []
-        },
-        "南投縣": {
-          "rain": null,
-          "stations": []
-        },
-        "雲林縣": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義市": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺南市": {
-          "rain": null,
-          "stations": []
-        },
-        "高雄市": {
-          "rain": null,
-          "stations": []
-        },
-        "屏東縣": {
-          "rain": "1.5",
+          "rain": "2.0",
           "stations": [
             {
               "id": "C0R44",
@@ -220,9 +215,9 @@
     },
     "2日累積": {
       "period": {
-        "updatetime": "2026/12/05 05:17:29",
+        "updatetime": "2026/12/05 05:27:12",
         "timefrom": "2026/12/04 00:00",
-        "timeto": "2026/12/05 05:10"
+        "timeto": "2026/12/05 05:20"
       },
       "counties": {
         "基隆市": {
@@ -298,17 +293,12 @@
           ]
         },
         "屏東縣": {
-          "rain": "1.5",
+          "rain": "2.0",
           "stations": [
             {
               "id": "C0R44",
               "name": "大漢山",
               "location": "屏東縣春日鄉(大漢山頂)"
-            },
-            {
-              "id": "C0R62",
-              "name": "墾雷",
-              "location": "屏東縣恆春鎮燈塔路51巷33號(墾丁雷達站區)"
             }
           ]
         },
@@ -358,9 +348,9 @@
     },
     "3日累積": {
       "period": {
-        "updatetime": "2026/12/05 05:17:29",
+        "updatetime": "2026/12/05 05:27:12",
         "timefrom": "2026/12/03 00:00",
-        "timeto": "2026/12/05 05:10"
+        "timeto": "2026/12/05 05:20"
       },
       "counties": {
         "基隆市": {
@@ -447,17 +437,12 @@
           ]
         },
         "屏東縣": {
-          "rain": "1.5",
+          "rain": "2.0",
           "stations": [
             {
               "id": "C0R44",
               "name": "大漢山",
               "location": "屏東縣春日鄉(大漢山頂)"
-            },
-            {
-              "id": "C0R62",
-              "name": "墾雷",
-              "location": "屏東縣恆春鎮燈塔路51巷33號(墾丁雷達站區)"
             }
           ]
         },
@@ -507,9 +492,9 @@
     },
     "4日累積": {
       "period": {
-        "updatetime": "2026/12/05 05:17:29",
+        "updatetime": "2026/12/05 05:27:12",
         "timefrom": "2026/12/02 00:00",
-        "timeto": "2026/12/05 05:10"
+        "timeto": "2026/12/05 05:20"
       },
       "counties": {
         "基隆市": {
@@ -602,17 +587,12 @@
           ]
         },
         "屏東縣": {
-          "rain": "1.5",
+          "rain": "2.0",
           "stations": [
             {
               "id": "C0R44",
               "name": "大漢山",
               "location": "屏東縣春日鄉(大漢山頂)"
-            },
-            {
-              "id": "C0R62",
-              "name": "墾雷",
-              "location": "屏東縣恆春鎮燈塔路51巷33號(墾丁雷達站區)"
             }
           ]
         },
@@ -662,9 +642,9 @@
     },
     "5日累積": {
       "period": {
-        "updatetime": "2026/12/05 05:17:29",
+        "updatetime": "2026/12/05 05:27:12",
         "timefrom": "2026/12/01 00:00",
-        "timeto": "2026/12/05 05:10"
+        "timeto": "2026/12/05 05:20"
       },
       "counties": {
         "基隆市": {
@@ -769,17 +749,12 @@
           ]
         },
         "屏東縣": {
-          "rain": "1.5",
+          "rain": "2.0",
           "stations": [
             {
               "id": "C0R44",
               "name": "大漢山",
               "location": "屏東縣春日鄉(大漢山頂)"
-            },
-            {
-              "id": "C0R62",
-              "name": "墾雷",
-              "location": "屏東縣恆春鎮燈塔路51巷33號(墾丁雷達站區)"
             }
           ]
         },
