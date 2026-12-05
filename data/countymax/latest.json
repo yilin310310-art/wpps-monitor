@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-05 20:40:35",
+  "fetched_at": "2026-12-05 20:50:27",
   "durations": {
     "最近1小時": {
       "period": {
-        "updatetime": "2026/12/05 20:36:29",
+        "updatetime": "2026/12/05 20:47:15",
         "timefrom": "2026/12/05 19:20",
         "timeto": "2026/12/05 20:20"
       },
@@ -71,7 +71,7 @@
           "stations": []
         },
         "高雄市": {
-          "rain": "4.5",
+          "rain": "5.0",
           "stations": [
             {
               "id": "46902",
@@ -112,7 +112,7 @@
     },
     "本日累積": {
       "period": {
-        "updatetime": "2026/12/05 20:36:29",
+        "updatetime": "2026/12/05 20:46:33",
         "timefrom": "2026/12/05 00:00",
         "timeto": "2026/12/05 20:20"
       },
@@ -128,156 +128,6 @@
               "id": "C0A89",
               "name": "雙溪",
               "location": "新北市雙溪區雙溪里(社區活動中心旁花圃)"
-            }
-          ]
-        },
-        "臺北市": {
-          "rain": null,
-          "stations": []
-        },
-        "桃園市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹縣": {
-          "rain": null,
-          "stations": []
-        },
-        "苗栗縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C0E82",
-              "name": "獅潭",
-              "location": "苗栗縣獅潭鄉(公所圖書館)"
-            }
-          ]
-        },
-        "臺中市": {
-          "rain": null,
-          "stations": []
-        },
-        "彰化縣": {
-          "rain": null,
-          "stations": []
-        },
-        "南投縣": {
-          "rain": null,
-          "stations": []
-        },
-        "雲林縣": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義市": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C2M9E",
-              "name": "陳厝寮",
-              "location": "嘉義縣民雄鄉民雄鄉三興村"
-            }
-          ]
-        },
-        "臺南市": {
-          "rain": null,
-          "stations": []
-        },
-        "高雄市": {
-          "rain": "114.5",
-          "stations": [
-            {
-              "id": "46902",
-              "name": "南沙島",
-              "location": "高雄市旗津區819號(太平島)"
-            }
-          ]
-        },
-        "屏東縣": {
-          "rain": "7.0",
-          "stations": [
-            {
-              "id": "01Q86",
-              "name": "水利署牡丹",
-              "location": "屏東縣牡丹鄉牡丹村 - 第7河川分署"
-            }
-          ]
-        },
-        "宜蘭縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C1U84",
-              "name": "東澳嶺",
-              "location": "宜蘭縣南澳鄉(東澳嶺營區)"
-            }
-          ]
-        },
-        "花蓮縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C0TC1",
-              "name": "西林林道12.5K",
-              "location": "花蓮縣萬榮鄉支亞干段240地號"
-            },
-            {
-              "id": "C0TC6",
-              "name": "王武塔山",
-              "location": "花蓮縣萬榮鄉大觀段63地號"
-            }
-          ]
-        },
-        "臺東縣": {
-          "rain": "11.0",
-          "stations": [
-            {
-              "id": "C0S73",
-              "name": "綠島",
-              "location": "臺東縣綠島鄉"
-            }
-          ]
-        },
-        "澎湖縣": {
-          "rain": null,
-          "stations": []
-        },
-        "金門縣": {
-          "rain": null,
-          "stations": []
-        },
-        "連江縣": {
-          "rain": null,
-          "stations": []
-        }
-      }
-    },
-    "2日累積": {
-      "period": {
-        "updatetime": "2026/12/05 20:36:29",
-        "timefrom": "2026/12/04 00:00",
-        "timeto": "2026/12/05 20:20"
-      },
-      "counties": {
-        "基隆市": {
-          "rain": null,
-          "stations": []
-        },
-        "新北市": {
-          "rain": "1.5",
-          "stations": [
-            {
-              "id": "C0AH3",
-              "name": "五分山",
-              "location": "新北市瑞芳區靜安路四段1巷1號(五分山雷達站旁)"
             }
           ]
         },
@@ -362,6 +212,156 @@
           ]
         },
         "宜蘭縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C1U84",
+              "name": "東澳嶺",
+              "location": "宜蘭縣南澳鄉(東澳嶺營區)"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0TC1",
+              "name": "西林林道12.5K",
+              "location": "花蓮縣萬榮鄉支亞干段240地號"
+            },
+            {
+              "id": "C0TC6",
+              "name": "王武塔山",
+              "location": "花蓮縣萬榮鄉大觀段63地號"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": "11.0",
+          "stations": [
+            {
+              "id": "C0S73",
+              "name": "綠島",
+              "location": "臺東縣綠島鄉"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "2日累積": {
+      "period": {
+        "updatetime": "2026/12/05 20:47:15",
+        "timefrom": "2026/12/04 00:00",
+        "timeto": "2026/12/05 20:20"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": "1.5",
+          "stations": [
+            {
+              "id": "C0AH3",
+              "name": "五分山",
+              "location": "新北市瑞芳區靜安路四段1巷1號(五分山雷達站旁)"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0E82",
+              "name": "獅潭",
+              "location": "苗栗縣獅潭鄉(公所圖書館)"
+            }
+          ]
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C2M9E",
+              "name": "陳厝寮",
+              "location": "嘉義縣民雄鄉民雄鄉三興村"
+            }
+          ]
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": "118.5",
+          "stations": [
+            {
+              "id": "46902",
+              "name": "南沙島",
+              "location": "高雄市旗津區819號(太平島)"
+            }
+          ]
+        },
+        "屏東縣": {
+          "rain": "7.0",
+          "stations": [
+            {
+              "id": "01Q86",
+              "name": "水利署牡丹",
+              "location": "屏東縣牡丹鄉牡丹村 - 第7河川分署"
+            }
+          ]
+        },
+        "宜蘭縣": {
           "rain": "11.0",
           "stations": [
             {
@@ -417,7 +417,7 @@
     },
     "3日累積": {
       "period": {
-        "updatetime": "2026/12/05 20:36:29",
+        "updatetime": "2026/12/05 20:47:15",
         "timefrom": "2026/12/03 00:00",
         "timeto": "2026/12/05 20:20"
       },
@@ -508,7 +508,7 @@
           ]
         },
         "高雄市": {
-          "rain": "118.0",
+          "rain": "120.0",
           "stations": [
             {
               "id": "46902",
@@ -573,7 +573,7 @@
     },
     "4日累積": {
       "period": {
-        "updatetime": "2026/12/05 20:36:29",
+        "updatetime": "2026/12/05 20:47:15",
         "timefrom": "2026/12/02 00:00",
         "timeto": "2026/12/05 20:20"
       },
@@ -670,7 +670,7 @@
           ]
         },
         "高雄市": {
-          "rain": "121.0",
+          "rain": "123.0",
           "stations": [
             {
               "id": "46902",
@@ -735,7 +735,7 @@
     },
     "5日累積": {
       "period": {
-        "updatetime": "2026/12/05 20:36:29",
+        "updatetime": "2026/12/05 20:47:15",
         "timefrom": "2026/12/01 00:00",
         "timeto": "2026/12/05 20:20"
       },
@@ -838,7 +838,7 @@
           ]
         },
         "高雄市": {
-          "rain": "124.5",
+          "rain": "126.5",
           "stations": [
             {
               "id": "46902",
