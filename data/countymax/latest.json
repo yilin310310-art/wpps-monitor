@@ -1,10 +1,141 @@
 {
-  "fetched_at": "2026-12-05 09:10:38",
+  "fetched_at": "2026-12-05 09:20:28",
   "durations": {
     "最近1小時": {
       "period": {
-        "updatetime": "2026/12/05 09:08:34",
-        "timefrom": "2026/12/05 08:00",
+        "updatetime": "2026/12/05 09:20:12",
+        "timefrom": "2026/12/05 08:10",
+        "timeto": "2026/12/05 09:10"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": null,
+          "stations": []
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0E82",
+              "name": "獅潭",
+              "location": "苗栗縣獅潭鄉(公所圖書館)"
+            }
+          ]
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": "6.5",
+          "stations": [
+            {
+              "id": "46902",
+              "name": "南沙島",
+              "location": "高雄市旗津區819號(太平島)"
+            }
+          ]
+        },
+        "屏東縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0R44",
+              "name": "大漢山",
+              "location": "屏東縣春日鄉(大漢山頂)"
+            },
+            {
+              "id": "C0R71",
+              "name": "龍磐",
+              "location": "屏東縣恆春鎮恆春助航臺(NDB歸航臺)"
+            },
+            {
+              "id": "C0R76",
+              "name": "南仁湖",
+              "location": "屏東縣滿州鄉南仁湖步道4K處山頂觀測站旁"
+            }
+          ]
+        },
+        "宜蘭縣": {
+          "rain": null,
+          "stations": []
+        },
+        "花蓮縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺東縣": {
+          "rain": "3.5",
+          "stations": [
+            {
+              "id": "C0S91",
+              "name": "蘭嶼燈塔",
+              "location": "臺東縣蘭嶼鄉椰油段1-7地號(蘭嶼燈塔旁)"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "本日累積": {
+      "period": {
+        "updatetime": "2026/12/05 09:09:11",
+        "timefrom": "2026/12/05 00:00",
         "timeto": "2026/12/05 09:00"
       },
       "counties": {
@@ -71,143 +202,7 @@
           "stations": []
         },
         "高雄市": {
-          "rain": "8.0",
-          "stations": [
-            {
-              "id": "46902",
-              "name": "南沙島",
-              "location": "高雄市旗津區819號(太平島)"
-            }
-          ]
-        },
-        "屏東縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C0R44",
-              "name": "大漢山",
-              "location": "屏東縣春日鄉(大漢山頂)"
-            },
-            {
-              "id": "C0R71",
-              "name": "龍磐",
-              "location": "屏東縣恆春鎮恆春助航臺(NDB歸航臺)"
-            },
-            {
-              "id": "C0R75",
-              "name": "四林格山",
-              "location": "屏東縣牡丹鄉四林格山遊樂區第2涼亭旁大草原"
-            },
-            {
-              "id": "C0R84",
-              "name": "牡丹池山",
-              "location": "屏東縣牡丹鄉牡丹池山山頂"
-            }
-          ]
-        },
-        "宜蘭縣": {
-          "rain": null,
-          "stations": []
-        },
-        "花蓮縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺東縣": {
-          "rain": "3.5",
-          "stations": [
-            {
-              "id": "C0S91",
-              "name": "蘭嶼燈塔",
-              "location": "臺東縣蘭嶼鄉椰油段1-7地號(蘭嶼燈塔旁)"
-            }
-          ]
-        },
-        "澎湖縣": {
-          "rain": null,
-          "stations": []
-        },
-        "金門縣": {
-          "rain": null,
-          "stations": []
-        },
-        "連江縣": {
-          "rain": null,
-          "stations": []
-        }
-      }
-    },
-    "本日累積": {
-      "period": {
-        "updatetime": "2026/12/05 08:57:10",
-        "timefrom": "2026/12/05 00:00",
-        "timeto": "2026/12/05 08:50"
-      },
-      "counties": {
-        "基隆市": {
-          "rain": null,
-          "stations": []
-        },
-        "新北市": {
-          "rain": null,
-          "stations": []
-        },
-        "臺北市": {
-          "rain": null,
-          "stations": []
-        },
-        "桃園市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹縣": {
-          "rain": null,
-          "stations": []
-        },
-        "苗栗縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C0E82",
-              "name": "獅潭",
-              "location": "苗栗縣獅潭鄉(公所圖書館)"
-            }
-          ]
-        },
-        "臺中市": {
-          "rain": null,
-          "stations": []
-        },
-        "彰化縣": {
-          "rain": null,
-          "stations": []
-        },
-        "南投縣": {
-          "rain": null,
-          "stations": []
-        },
-        "雲林縣": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義市": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺南市": {
-          "rain": null,
-          "stations": []
-        },
-        "高雄市": {
-          "rain": "61.0",
+          "rain": "61.5",
           "stations": [
             {
               "id": "46902",
@@ -235,7 +230,7 @@
           "stations": []
         },
         "臺東縣": {
-          "rain": "4.0",
+          "rain": "4.5",
           "stations": [
             {
               "id": "C0S91",
@@ -260,9 +255,9 @@
     },
     "2日累積": {
       "period": {
-        "updatetime": "2026/12/05 08:57:10",
+        "updatetime": "2026/12/05 09:17:12",
         "timefrom": "2026/12/04 00:00",
-        "timeto": "2026/12/05 08:50"
+        "timeto": "2026/12/05 09:00"
       },
       "counties": {
         "基隆市": {
@@ -334,7 +329,7 @@
           "stations": []
         },
         "高雄市": {
-          "rain": "63.0",
+          "rain": "65.0",
           "stations": [
             {
               "id": "46902",
@@ -380,6 +375,11 @@
               "id": "C0S90",
               "name": "蘭嶼高中",
               "location": "臺東縣蘭嶼鄉椰油村37號(蘭嶼高中內)"
+            },
+            {
+              "id": "C0S91",
+              "name": "蘭嶼燈塔",
+              "location": "臺東縣蘭嶼鄉椰油段1-7地號(蘭嶼燈塔旁)"
             }
           ]
         },
@@ -399,9 +399,9 @@
     },
     "3日累積": {
       "period": {
-        "updatetime": "2026/12/05 08:57:10",
+        "updatetime": "2026/12/05 09:17:12",
         "timefrom": "2026/12/03 00:00",
-        "timeto": "2026/12/05 08:50"
+        "timeto": "2026/12/05 09:00"
       },
       "counties": {
         "基隆市": {
@@ -484,7 +484,7 @@
           ]
         },
         "高雄市": {
-          "rain": "64.5",
+          "rain": "66.5",
           "stations": [
             {
               "id": "46902",
@@ -549,9 +549,9 @@
     },
     "4日累積": {
       "period": {
-        "updatetime": "2026/12/05 08:57:10",
+        "updatetime": "2026/12/05 09:17:12",
         "timefrom": "2026/12/02 00:00",
-        "timeto": "2026/12/05 08:50"
+        "timeto": "2026/12/05 09:00"
       },
       "counties": {
         "基隆市": {
@@ -640,7 +640,7 @@
           ]
         },
         "高雄市": {
-          "rain": "67.5",
+          "rain": "69.5",
           "stations": [
             {
               "id": "46902",
@@ -705,9 +705,9 @@
     },
     "5日累積": {
       "period": {
-        "updatetime": "2026/12/05 08:57:10",
+        "updatetime": "2026/12/05 09:17:12",
         "timefrom": "2026/12/01 00:00",
-        "timeto": "2026/12/05 08:50"
+        "timeto": "2026/12/05 09:00"
       },
       "counties": {
         "基隆市": {
@@ -802,7 +802,7 @@
           ]
         },
         "高雄市": {
-          "rain": "71.0",
+          "rain": "73.0",
           "stations": [
             {
               "id": "46902",
