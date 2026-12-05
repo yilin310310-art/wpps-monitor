@@ -1,16 +1,22 @@
 {
-  "fetched_at": "2026-12-06 00:10:35",
+  "fetched_at": "2026-12-06 00:20:30",
   "durations": {
     "最近1小時": {
       "period": {
-        "updatetime": "2026/12/05 23:57:10",
-        "timefrom": "2026/12/05 22:10",
-        "timeto": "2026/12/05 23:10"
+        "updatetime": "2026/12/06 00:20:14",
+        "timefrom": "2026/12/05 23:10",
+        "timeto": "2026/12/06 00:10"
       },
       "counties": {
         "基隆市": {
-          "rain": null,
-          "stations": []
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "46695",
+              "name": "彭佳嶼",
+              "location": "基隆市中正區彭佳嶼路2號"
+            }
+          ]
         },
         "新北市": {
           "rain": null,
@@ -65,7 +71,7 @@
           "stations": []
         },
         "高雄市": {
-          "rain": "1.5",
+          "rain": "1.0",
           "stations": [
             {
               "id": "46902",
@@ -75,14 +81,8 @@
           ]
         },
         "屏東縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C0R44",
-              "name": "大漢山",
-              "location": "屏東縣春日鄉(大漢山頂)"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "宜蘭縣": {
           "rain": "0.5",
@@ -107,12 +107,17 @@
           "stations": []
         },
         "金門縣": {
-          "rain": "1.0",
+          "rain": "0.5",
           "stations": [
             {
               "id": "C0W14",
               "name": "金沙",
               "location": "金門縣金沙鎮環島北路四段465號(自來水廠榮湖淨水場)"
+            },
+            {
+              "id": "C0W15",
+              "name": "金寧",
+              "location": "金門縣金寧鄉頂林路315號(金門縣消防局)"
             },
             {
               "id": "C2W03",
@@ -129,9 +134,9 @@
     },
     "本日累積": {
       "period": {
-        "updatetime": "2026/12/06 00:06:12",
-        "timefrom": "2026/12/05 00:00",
-        "timeto": "2026/12/05 23:10"
+        "updatetime": "2026/12/06 00:16:12",
+        "timefrom": "2026/12/06 00:00",
+        "timeto": "2026/12/06 00:00"
       },
       "counties": {
         "基隆市": {
@@ -145,14 +150,8 @@
           ]
         },
         "新北市": {
-          "rain": "1.5",
-          "stations": [
-            {
-              "id": "C0A89",
-              "name": "雙溪",
-              "location": "新北市雙溪區雙溪里(社區活動中心旁花圃)"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "臺北市": {
           "rain": null,
@@ -171,14 +170,8 @@
           "stations": []
         },
         "苗栗縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C0E82",
-              "name": "獅潭",
-              "location": "苗栗縣獅潭鄉(公所圖書館)"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "臺中市": {
           "rain": null,
@@ -201,87 +194,40 @@
           "stations": []
         },
         "嘉義縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C2M9E",
-              "name": "陳厝寮",
-              "location": "嘉義縣民雄鄉民雄鄉三興村"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "臺南市": {
           "rain": null,
           "stations": []
         },
         "高雄市": {
-          "rain": "118.5",
-          "stations": [
-            {
-              "id": "46902",
-              "name": "南沙島",
-              "location": "高雄市旗津區819號(太平島)"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "屏東縣": {
-          "rain": "7.0",
-          "stations": [
-            {
-              "id": "01Q86",
-              "name": "水利署牡丹",
-              "location": "屏東縣牡丹鄉牡丹村 - 第7河川分署"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "宜蘭縣": {
-          "rain": "1.5",
-          "stations": [
-            {
-              "id": "C1U84",
-              "name": "東澳嶺",
-              "location": "宜蘭縣南澳鄉(東澳嶺營區)"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "花蓮縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C0TC1",
-              "name": "西林林道12.5K",
-              "location": "花蓮縣萬榮鄉支亞干段240地號"
-            },
-            {
-              "id": "C0TC6",
-              "name": "王武塔山",
-              "location": "花蓮縣萬榮鄉大觀段63地號"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "臺東縣": {
-          "rain": "11.0",
-          "stations": [
-            {
-              "id": "C0S73",
-              "name": "綠島",
-              "location": "臺東縣綠島鄉"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "澎湖縣": {
           "rain": null,
           "stations": []
         },
         "金門縣": {
-          "rain": "2.5",
-          "stations": [
-            {
-              "id": "C0W14",
-              "name": "金沙",
-              "location": "金門縣金沙鎮環島北路四段465號(自來水廠榮湖淨水場)"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "連江縣": {
           "rain": null,
@@ -453,13 +399,13 @@
     },
     "3日累積": {
       "period": {
-        "updatetime": "2026/12/06 00:07:12",
+        "updatetime": "2026/12/06 00:17:12",
         "timefrom": "2026/12/04 00:00",
         "timeto": "2026/12/06 00:00"
       },
       "counties": {
         "基隆市": {
-          "rain": "0.5",
+          "rain": "1.0",
           "stations": [
             {
               "id": "46695",
@@ -625,13 +571,13 @@
     },
     "4日累積": {
       "period": {
-        "updatetime": "2026/12/06 00:07:12",
+        "updatetime": "2026/12/06 00:17:12",
         "timefrom": "2026/12/03 00:00",
         "timeto": "2026/12/06 00:00"
       },
       "counties": {
         "基隆市": {
-          "rain": "0.5",
+          "rain": "1.0",
           "stations": [
             {
               "id": "46695",
@@ -793,13 +739,13 @@
     },
     "5日累積": {
       "period": {
-        "updatetime": "2026/12/06 00:07:12",
+        "updatetime": "2026/12/06 00:17:12",
         "timefrom": "2026/12/02 00:00",
         "timeto": "2026/12/06 00:00"
       },
       "counties": {
         "基隆市": {
-          "rain": "0.5",
+          "rain": "1.0",
           "stations": [
             {
               "id": "46695",
