@@ -1,0 +1,929 @@
+{
+  "fetched_at": "2026-12-07 20:20:33",
+  "durations": {
+    "最近1小時": {
+      "period": {
+        "updatetime": "2026/12/07 20:09:11",
+        "timefrom": "2026/12/07 19:00",
+        "timeto": "2026/12/07 20:00"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C2A88",
+              "name": "福隆",
+              "location": "新北市貢寮區東北角海岸國家風景管理處之福隆遊客中心後方"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": null,
+          "stations": []
+        },
+        "屏東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "宜蘭縣": {
+          "rain": "24.5",
+          "stations": [
+            {
+              "id": "C0U76",
+              "name": "東澳",
+              "location": "宜蘭縣南澳鄉東岳村蘇花路三段209號(東澳國小)"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": "19.0",
+          "stations": [
+            {
+              "id": "C0Z19",
+              "name": "富世",
+              "location": "花蓮縣秀林鄉富世村127號(富世國小)"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": "4.0",
+          "stations": [
+            {
+              "id": "C0SD9",
+              "name": "龍泉苗圃",
+              "location": "臺東縣海端鄉達思達斯段1地號"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "本日累積": {
+      "period": {
+        "updatetime": "2026/12/07 20:09:11",
+        "timefrom": "2026/12/07 00:00",
+        "timeto": "2026/12/07 20:00"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": "71.5",
+          "stations": [
+            {
+              "id": "C0A97",
+              "name": "三貂角",
+              "location": "新北市貢寮區(三貂角燈塔旁)"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": null,
+          "stations": []
+        },
+        "屏東縣": {
+          "rain": "4.0",
+          "stations": [
+            {
+              "id": "C0R44",
+              "name": "大漢山",
+              "location": "屏東縣春日鄉(大漢山頂)"
+            }
+          ]
+        },
+        "宜蘭縣": {
+          "rain": "47.5",
+          "stations": [
+            {
+              "id": "C0UA6",
+              "name": "樟樹山",
+              "location": "宜蘭縣南澳鄉武塔村樟樹山附近山區"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": "45.5",
+          "stations": [
+            {
+              "id": "C0TA4",
+              "name": "秀林",
+              "location": "花蓮縣秀林鄉和平村"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": "4.0",
+          "stations": [
+            {
+              "id": "C0SD9",
+              "name": "龍泉苗圃",
+              "location": "臺東縣海端鄉達思達斯段1地號"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "2日累積": {
+      "period": {
+        "updatetime": "2026/12/07 20:17:11",
+        "timefrom": "2026/12/06 00:00",
+        "timeto": "2026/12/07 20:10"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "46695",
+              "name": "彭佳嶼",
+              "location": "基隆市中正區彭佳嶼路2號"
+            }
+          ]
+        },
+        "新北市": {
+          "rain": "71.5",
+          "stations": [
+            {
+              "id": "C0A97",
+              "name": "三貂角",
+              "location": "新北市貢寮區(三貂角燈塔旁)"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "46755",
+              "name": "玉山",
+              "location": "南投縣信義鄉玉山北峰1號"
+            }
+          ]
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": "2.5",
+          "stations": [
+            {
+              "id": "46902",
+              "name": "南沙島",
+              "location": "高雄市旗津區819號(太平島)"
+            }
+          ]
+        },
+        "屏東縣": {
+          "rain": "12.5",
+          "stations": [
+            {
+              "id": "C0R44",
+              "name": "大漢山",
+              "location": "屏東縣春日鄉(大漢山頂)"
+            }
+          ]
+        },
+        "宜蘭縣": {
+          "rain": "89.5",
+          "stations": [
+            {
+              "id": "C1U85",
+              "name": "觀音海岸",
+              "location": "宜蘭縣南澳鄉(和平事業區91林班)"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": "73.5",
+          "stations": [
+            {
+              "id": "C0Z19",
+              "name": "富世",
+              "location": "花蓮縣秀林鄉富世村127號(富世國小)"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": "13.5",
+          "stations": [
+            {
+              "id": "C0SA2",
+              "name": "金崙山",
+              "location": "臺東縣太麻里鄉富山產業道路附近山區(與金峰鄉交界附近)"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "C0W16",
+              "name": "烏坵",
+              "location": "金門縣烏坵鄉"
+            }
+          ]
+        },
+        "連江縣": {
+          "rain": "7.0",
+          "stations": [
+            {
+              "id": "CAW01",
+              "name": "東引",
+              "location": "連江縣東引鄉(東引機場候機室旁)"
+            }
+          ]
+        }
+      }
+    },
+    "3日累積": {
+      "period": {
+        "updatetime": "2026/12/07 20:17:11",
+        "timefrom": "2026/12/05 00:00",
+        "timeto": "2026/12/07 20:10"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "46695",
+              "name": "彭佳嶼",
+              "location": "基隆市中正區彭佳嶼路2號"
+            }
+          ]
+        },
+        "新北市": {
+          "rain": "71.5",
+          "stations": [
+            {
+              "id": "C0A97",
+              "name": "三貂角",
+              "location": "新北市貢寮區(三貂角燈塔旁)"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0E82",
+              "name": "獅潭",
+              "location": "苗栗縣獅潭鄉(公所圖書館)"
+            }
+          ]
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "46755",
+              "name": "玉山",
+              "location": "南投縣信義鄉玉山北峰1號"
+            }
+          ]
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C2M9E",
+              "name": "陳厝寮",
+              "location": "嘉義縣民雄鄉民雄鄉三興村"
+            }
+          ]
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": "121.0",
+          "stations": [
+            {
+              "id": "46902",
+              "name": "南沙島",
+              "location": "高雄市旗津區819號(太平島)"
+            }
+          ]
+        },
+        "屏東縣": {
+          "rain": "19.0",
+          "stations": [
+            {
+              "id": "C0R44",
+              "name": "大漢山",
+              "location": "屏東縣春日鄉(大漢山頂)"
+            }
+          ]
+        },
+        "宜蘭縣": {
+          "rain": "89.5",
+          "stations": [
+            {
+              "id": "C1U85",
+              "name": "觀音海岸",
+              "location": "宜蘭縣南澳鄉(和平事業區91林班)"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": "73.5",
+          "stations": [
+            {
+              "id": "C0Z19",
+              "name": "富世",
+              "location": "花蓮縣秀林鄉富世村127號(富世國小)"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": "17.5",
+          "stations": [
+            {
+              "id": "C0SA2",
+              "name": "金崙山",
+              "location": "臺東縣太麻里鄉富山產業道路附近山區(與金峰鄉交界附近)"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": "2.5",
+          "stations": [
+            {
+              "id": "C0W14",
+              "name": "金沙",
+              "location": "金門縣金沙鎮環島北路四段465號(自來水廠榮湖淨水場)"
+            }
+          ]
+        },
+        "連江縣": {
+          "rain": "7.0",
+          "stations": [
+            {
+              "id": "CAW01",
+              "name": "東引",
+              "location": "連江縣東引鄉(東引機場候機室旁)"
+            }
+          ]
+        }
+      }
+    },
+    "4日累積": {
+      "period": {
+        "updatetime": "2026/12/07 20:17:11",
+        "timefrom": "2026/12/04 00:00",
+        "timeto": "2026/12/07 20:10"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "46695",
+              "name": "彭佳嶼",
+              "location": "基隆市中正區彭佳嶼路2號"
+            }
+          ]
+        },
+        "新北市": {
+          "rain": "71.5",
+          "stations": [
+            {
+              "id": "C0A97",
+              "name": "三貂角",
+              "location": "新北市貢寮區(三貂角燈塔旁)"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0E82",
+              "name": "獅潭",
+              "location": "苗栗縣獅潭鄉(公所圖書館)"
+            }
+          ]
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "46755",
+              "name": "玉山",
+              "location": "南投縣信義鄉玉山北峰1號"
+            }
+          ]
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C2M9E",
+              "name": "陳厝寮",
+              "location": "嘉義縣民雄鄉民雄鄉三興村"
+            }
+          ]
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": "123.0",
+          "stations": [
+            {
+              "id": "46902",
+              "name": "南沙島",
+              "location": "高雄市旗津區819號(太平島)"
+            }
+          ]
+        },
+        "屏東縣": {
+          "rain": "19.0",
+          "stations": [
+            {
+              "id": "C0R44",
+              "name": "大漢山",
+              "location": "屏東縣春日鄉(大漢山頂)"
+            }
+          ]
+        },
+        "宜蘭縣": {
+          "rain": "89.5",
+          "stations": [
+            {
+              "id": "C1U85",
+              "name": "觀音海岸",
+              "location": "宜蘭縣南澳鄉(和平事業區91林班)"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": "73.5",
+          "stations": [
+            {
+              "id": "C0Z19",
+              "name": "富世",
+              "location": "花蓮縣秀林鄉富世村127號(富世國小)"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": "17.5",
+          "stations": [
+            {
+              "id": "C0SA2",
+              "name": "金崙山",
+              "location": "臺東縣太麻里鄉富山產業道路附近山區(與金峰鄉交界附近)"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": "2.5",
+          "stations": [
+            {
+              "id": "C0W14",
+              "name": "金沙",
+              "location": "金門縣金沙鎮環島北路四段465號(自來水廠榮湖淨水場)"
+            }
+          ]
+        },
+        "連江縣": {
+          "rain": "7.0",
+          "stations": [
+            {
+              "id": "CAW01",
+              "name": "東引",
+              "location": "連江縣東引鄉(東引機場候機室旁)"
+            }
+          ]
+        }
+      }
+    },
+    "5日累積": {
+      "period": {
+        "updatetime": "2026/12/07 20:17:11",
+        "timefrom": "2026/12/03 00:00",
+        "timeto": "2026/12/07 20:10"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "46695",
+              "name": "彭佳嶼",
+              "location": "基隆市中正區彭佳嶼路2號"
+            }
+          ]
+        },
+        "新北市": {
+          "rain": "71.5",
+          "stations": [
+            {
+              "id": "C0A97",
+              "name": "三貂角",
+              "location": "新北市貢寮區(三貂角燈塔旁)"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0E82",
+              "name": "獅潭",
+              "location": "苗栗縣獅潭鄉(公所圖書館)"
+            }
+          ]
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "46755",
+              "name": "玉山",
+              "location": "南投縣信義鄉玉山北峰1號"
+            }
+          ]
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C2M9E",
+              "name": "陳厝寮",
+              "location": "嘉義縣民雄鄉民雄鄉三興村"
+            }
+          ]
+        },
+        "臺南市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C2N18",
+              "name": "鹿陶洋",
+              "location": "臺南市楠西區鹿田里"
+            },
+            {
+              "id": "C2N19",
+              "name": "烏樹",
+              "location": "臺南市後壁區烏樹里"
+            }
+          ]
+        },
+        "高雄市": {
+          "rain": "124.5",
+          "stations": [
+            {
+              "id": "46902",
+              "name": "南沙島",
+              "location": "高雄市旗津區819號(太平島)"
+            }
+          ]
+        },
+        "屏東縣": {
+          "rain": "19.0",
+          "stations": [
+            {
+              "id": "C0R44",
+              "name": "大漢山",
+              "location": "屏東縣春日鄉(大漢山頂)"
+            }
+          ]
+        },
+        "宜蘭縣": {
+          "rain": "89.5",
+          "stations": [
+            {
+              "id": "C1U85",
+              "name": "觀音海岸",
+              "location": "宜蘭縣南澳鄉(和平事業區91林班)"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": "73.5",
+          "stations": [
+            {
+              "id": "C0Z19",
+              "name": "富世",
+              "location": "花蓮縣秀林鄉富世村127號(富世國小)"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": "17.5",
+          "stations": [
+            {
+              "id": "C0SA2",
+              "name": "金崙山",
+              "location": "臺東縣太麻里鄉富山產業道路附近山區(與金峰鄉交界附近)"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": "2.5",
+          "stations": [
+            {
+              "id": "C0W14",
+              "name": "金沙",
+              "location": "金門縣金沙鎮環島北路四段465號(自來水廠榮湖淨水場)"
+            }
+          ]
+        },
+        "連江縣": {
+          "rain": "7.0",
+          "stations": [
+            {
+              "id": "CAW01",
+              "name": "東引",
+              "location": "連江縣東引鄉(東引機場候機室旁)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "errors": {}
+}
