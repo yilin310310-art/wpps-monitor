@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-09 01:50:30",
+  "fetched_at": "2026-12-09 02:01:00",
   "durations": {
     "最近1小時": {
       "period": {
-        "updatetime": "2026/12/09 01:46:11",
-        "timefrom": "2026/12/09 00:30",
-        "timeto": "2026/12/09 01:30"
+        "updatetime": "2026/12/09 01:58:10",
+        "timefrom": "2026/12/09 00:40",
+        "timeto": "2026/12/09 01:40"
       },
       "counties": {
         "基隆市": {
@@ -35,7 +35,156 @@
           "stations": []
         },
         "新竹縣": {
-          "rain": "3.0",
+          "rain": "4.0",
+          "stations": [
+            {
+              "id": "C2D72",
+              "name": "關西工作站",
+              "location": "新竹縣關西鎮竹30鄉道12號"
+            }
+          ]
+        },
+        "苗栗縣": {
+          "rain": "4.0",
+          "stations": [
+            {
+              "id": "C0E93",
+              "name": "龍鳳",
+              "location": "苗栗縣竹南鎮龍江街359巷5號(龍鳳安檢所樓頂)"
+            }
+          ]
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": null,
+          "stations": []
+        },
+        "屏東縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0R62",
+              "name": "墾雷",
+              "location": "屏東縣恆春鎮燈塔路51巷33號(墾丁雷達站區)"
+            },
+            {
+              "id": "C0R71",
+              "name": "龍磐",
+              "location": "屏東縣恆春鎮恆春助航臺(NDB歸航臺)"
+            }
+          ]
+        },
+        "宜蘭縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C1U84",
+              "name": "東澳嶺",
+              "location": "宜蘭縣南澳鄉(東澳嶺營區)"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺東縣": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "46762",
+              "name": "蘭嶼",
+              "location": "臺東縣蘭嶼鄉紅頭村2號"
+            },
+            {
+              "id": "C0SD3",
+              "name": "東清國小",
+              "location": "臺東縣蘭嶼鄉東清村1鄰東清1號"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0W22",
+              "name": "北竿",
+              "location": "連江縣北竿鄉?里村1-1號"
+            }
+          ]
+        }
+      }
+    },
+    "本日累積": {
+      "period": {
+        "updatetime": "2026/12/09 01:58:10",
+        "timefrom": "2026/12/09 00:00",
+        "timeto": "2026/12/09 01:40"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": "2.0",
+          "stations": [
+            {
+              "id": "01A21",
+              "name": "大豹",
+              "location": "新北市三峽區插角里 - 第10河川分署"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": "4.0",
           "stations": [
             {
               "id": "C1D63",
@@ -98,171 +247,11 @@
               "id": "C0R62",
               "name": "墾雷",
               "location": "屏東縣恆春鎮燈塔路51巷33號(墾丁雷達站區)"
-            }
-          ]
-        },
-        "宜蘭縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C1U84",
-              "name": "東澳嶺",
-              "location": "宜蘭縣南澳鄉(東澳嶺營區)"
-            }
-          ]
-        },
-        "花蓮縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C1T95",
-              "name": "太安",
-              "location": "花蓮縣萬榮鄉(太田事業區128林班、馬太鞍苗圃)"
-            }
-          ]
-        },
-        "臺東縣": {
-          "rain": "2.0",
-          "stations": [
-            {
-              "id": "C0SD3",
-              "name": "東清國小",
-              "location": "臺東縣蘭嶼鄉東清村1鄰東清1號"
-            }
-          ]
-        },
-        "澎湖縣": {
-          "rain": null,
-          "stations": []
-        },
-        "金門縣": {
-          "rain": null,
-          "stations": []
-        },
-        "連江縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C0W22",
-              "name": "北竿",
-              "location": "連江縣北竿鄉?里村1-1號"
-            }
-          ]
-        }
-      }
-    },
-    "本日累積": {
-      "period": {
-        "updatetime": "2026/12/09 01:37:14",
-        "timefrom": "2026/12/09 00:00",
-        "timeto": "2026/12/09 01:30"
-      },
-      "counties": {
-        "基隆市": {
-          "rain": null,
-          "stations": []
-        },
-        "新北市": {
-          "rain": "1.0",
-          "stations": [
-            {
-              "id": "01A21",
-              "name": "大豹",
-              "location": "新北市三峽區插角里 - 第10河川分署"
             },
             {
-              "id": "01A22",
-              "name": "水利署三峽",
-              "location": "新北市三峽區鳶山里中山路551號(板新給水廠) - 第10河川分署"
-            },
-            {
-              "id": "01A35",
-              "name": "水利署富貴角",
-              "location": "新北市石門區老梅里老梅路10號(老梅國小) - 第10河川分署"
-            },
-            {
-              "id": "81AI0",
-              "name": "五寮國小",
-              "location": "新北市三峽區五寮里69號 - 農村水保署"
-            },
-            {
-              "id": "C0AJ4",
-              "name": "石門",
-              "location": "新北市石門區草埔尾5號(黃金海岸高爾夫球場)"
-            }
-          ]
-        },
-        "臺北市": {
-          "rain": null,
-          "stations": []
-        },
-        "桃園市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹縣": {
-          "rain": "3.5",
-          "stations": [
-            {
-              "id": "C1D63",
-              "name": "飛鳳山",
-              "location": "新竹縣芎林鄉王爺坑段83-7地號"
-            }
-          ]
-        },
-        "苗栗縣": {
-          "rain": "4.5",
-          "stations": [
-            {
-              "id": "C0E93",
-              "name": "龍鳳",
-              "location": "苗栗縣竹南鎮龍江街359巷5號(龍鳳安檢所樓頂)"
-            }
-          ]
-        },
-        "臺中市": {
-          "rain": null,
-          "stations": []
-        },
-        "彰化縣": {
-          "rain": null,
-          "stations": []
-        },
-        "南投縣": {
-          "rain": null,
-          "stations": []
-        },
-        "雲林縣": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義市": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺南市": {
-          "rain": null,
-          "stations": []
-        },
-        "高雄市": {
-          "rain": null,
-          "stations": []
-        },
-        "屏東縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C0R62",
-              "name": "墾雷",
-              "location": "屏東縣恆春鎮燈塔路51巷33號(墾丁雷達站區)"
+              "id": "C0R71",
+              "name": "龍磐",
+              "location": "屏東縣恆春鎮恆春助航臺(NDB歸航臺)"
             }
           ]
         },
@@ -328,7 +317,7 @@
     },
     "2日累積": {
       "period": {
-        "updatetime": "2026/12/09 01:46:25",
+        "updatetime": "2026/12/09 01:56:24",
         "timefrom": "2026/12/08 00:00",
         "timeto": "2026/12/09 01:40"
       },
@@ -366,7 +355,7 @@
           "stations": []
         },
         "新竹縣": {
-          "rain": "4.0",
+          "rain": "4.5",
           "stations": [
             {
               "id": "C2D72",
@@ -500,7 +489,7 @@
     },
     "3日累積": {
       "period": {
-        "updatetime": "2026/12/09 01:46:25",
+        "updatetime": "2026/12/09 01:56:24",
         "timefrom": "2026/12/07 00:00",
         "timeto": "2026/12/09 01:40"
       },
@@ -538,7 +527,7 @@
           "stations": []
         },
         "新竹縣": {
-          "rain": "4.0",
+          "rain": "4.5",
           "stations": [
             {
               "id": "C2D72",
@@ -669,7 +658,7 @@
     },
     "4日累積": {
       "period": {
-        "updatetime": "2026/12/09 01:46:25",
+        "updatetime": "2026/12/09 01:58:10",
         "timefrom": "2026/12/06 00:00",
         "timeto": "2026/12/09 01:40"
       },
@@ -713,7 +702,7 @@
           "stations": []
         },
         "新竹縣": {
-          "rain": "4.0",
+          "rain": "4.5",
           "stations": [
             {
               "id": "C2D72",
@@ -862,7 +851,7 @@
     },
     "5日累積": {
       "period": {
-        "updatetime": "2026/12/09 01:46:25",
+        "updatetime": "2026/12/09 01:58:10",
         "timefrom": "2026/12/05 00:00",
         "timeto": "2026/12/09 01:40"
       },
@@ -906,7 +895,7 @@
           "stations": []
         },
         "新竹縣": {
-          "rain": "4.0",
+          "rain": "4.5",
           "stations": [
             {
               "id": "C2D72",
