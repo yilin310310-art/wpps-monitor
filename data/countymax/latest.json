@@ -1,144 +1,11 @@
 {
-  "fetched_at": "2026-12-08 23:10:31",
+  "fetched_at": "2026-12-08 23:21:06",
   "durations": {
-    "最近1小時": {
-      "period": {
-        "updatetime": "2026/12/08 22:57:11",
-        "timefrom": "2026/12/08 21:50",
-        "timeto": "2026/12/08 22:50"
-      },
-      "counties": {
-        "基隆市": {
-          "rain": null,
-          "stations": []
-        },
-        "新北市": {
-          "rain": null,
-          "stations": []
-        },
-        "臺北市": {
-          "rain": null,
-          "stations": []
-        },
-        "桃園市": {
-          "rain": "14.0",
-          "stations": [
-            {
-              "id": "C0C63",
-              "name": "大溪",
-              "location": "桃園市大溪區員林路二段450號(員樹林國小)"
-            }
-          ]
-        },
-        "新竹市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹縣": {
-          "rain": null,
-          "stations": []
-        },
-        "苗栗縣": {
-          "rain": "2.0",
-          "stations": [
-            {
-              "id": "C0E87",
-              "name": "高鐵苗栗",
-              "location": "苗栗縣後龍鎮高鐵三路268號(高鐵苗栗站外)"
-            }
-          ]
-        },
-        "臺中市": {
-          "rain": null,
-          "stations": []
-        },
-        "彰化縣": {
-          "rain": null,
-          "stations": []
-        },
-        "南投縣": {
-          "rain": null,
-          "stations": []
-        },
-        "雲林縣": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義市": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺南市": {
-          "rain": null,
-          "stations": []
-        },
-        "高雄市": {
-          "rain": null,
-          "stations": []
-        },
-        "屏東縣": {
-          "rain": null,
-          "stations": []
-        },
-        "宜蘭縣": {
-          "rain": "3.5",
-          "stations": [
-            {
-              "id": "C0UA8",
-              "name": "大溪漁港",
-              "location": "宜蘭縣頭城鎮濱海路5段492號(大溪安檢所樓頂)"
-            }
-          ]
-        },
-        "花蓮縣": {
-          "rain": "2.5",
-          "stations": [
-            {
-              "id": "81T99",
-              "name": "高山部落",
-              "location": "花蓮縣豐濱鄉磯崎（台11線38.5K處） - 農村水保署"
-            }
-          ]
-        },
-        "臺東縣": {
-          "rain": "3.0",
-          "stations": [
-            {
-              "id": "46762",
-              "name": "蘭嶼",
-              "location": "臺東縣蘭嶼鄉紅頭村2號"
-            }
-          ]
-        },
-        "澎湖縣": {
-          "rain": null,
-          "stations": []
-        },
-        "金門縣": {
-          "rain": null,
-          "stations": []
-        },
-        "連江縣": {
-          "rain": "1.0",
-          "stations": [
-            {
-              "id": "CAW01",
-              "name": "東引",
-              "location": "連江縣東引鄉(東引機場候機室旁)"
-            }
-          ]
-        }
-      }
-    },
     "本日累積": {
       "period": {
-        "updatetime": "2026/12/08 22:57:11",
+        "updatetime": "2026/12/08 23:16:12",
         "timefrom": "2026/12/08 00:00",
-        "timeto": "2026/12/08 22:50"
+        "timeto": "2026/12/08 23:00"
       },
       "counties": {
         "基隆市": {
@@ -160,7 +27,7 @@
           "stations": []
         },
         "桃園市": {
-          "rain": "14.0",
+          "rain": "15.0",
           "stations": [
             {
               "id": "C0C63",
@@ -290,7 +157,7 @@
           "stations": []
         },
         "連江縣": {
-          "rain": "3.0",
+          "rain": "3.5",
           "stations": [
             {
               "id": "CAW01",
@@ -303,9 +170,9 @@
     },
     "2日累積": {
       "period": {
-        "updatetime": "2026/12/08 22:57:11",
+        "updatetime": "2026/12/08 23:17:12",
         "timefrom": "2026/12/07 00:00",
-        "timeto": "2026/12/08 22:50"
+        "timeto": "2026/12/08 23:10"
       },
       "counties": {
         "基隆市": {
@@ -327,7 +194,7 @@
           "stations": []
         },
         "桃園市": {
-          "rain": "14.0",
+          "rain": "15.0",
           "stations": [
             {
               "id": "C0C63",
@@ -464,7 +331,7 @@
           "stations": []
         },
         "連江縣": {
-          "rain": "3.0",
+          "rain": "3.5",
           "stations": [
             {
               "id": "CAW01",
@@ -477,9 +344,9 @@
     },
     "3日累積": {
       "period": {
-        "updatetime": "2026/12/08 22:57:11",
+        "updatetime": "2026/12/08 23:17:12",
         "timefrom": "2026/12/06 00:00",
-        "timeto": "2026/12/08 22:50"
+        "timeto": "2026/12/08 23:10"
       },
       "counties": {
         "基隆市": {
@@ -507,7 +374,7 @@
           "stations": []
         },
         "桃園市": {
-          "rain": "14.0",
+          "rain": "15.0",
           "stations": [
             {
               "id": "C0C63",
@@ -662,7 +529,7 @@
           ]
         },
         "連江縣": {
-          "rain": "10.0",
+          "rain": "10.5",
           "stations": [
             {
               "id": "CAW01",
@@ -675,9 +542,9 @@
     },
     "4日累積": {
       "period": {
-        "updatetime": "2026/12/08 22:57:11",
+        "updatetime": "2026/12/08 23:17:12",
         "timefrom": "2026/12/05 00:00",
-        "timeto": "2026/12/08 22:50"
+        "timeto": "2026/12/08 23:10"
       },
       "counties": {
         "基隆市": {
@@ -705,7 +572,7 @@
           "stations": []
         },
         "桃園市": {
-          "rain": "14.0",
+          "rain": "15.0",
           "stations": [
             {
               "id": "C0C63",
@@ -860,7 +727,7 @@
           ]
         },
         "連江縣": {
-          "rain": "10.0",
+          "rain": "10.5",
           "stations": [
             {
               "id": "CAW01",
@@ -873,9 +740,9 @@
     },
     "5日累積": {
       "period": {
-        "updatetime": "2026/12/08 22:57:11",
+        "updatetime": "2026/12/08 23:17:12",
         "timefrom": "2026/12/04 00:00",
-        "timeto": "2026/12/08 22:50"
+        "timeto": "2026/12/08 23:10"
       },
       "counties": {
         "基隆市": {
@@ -903,7 +770,7 @@
           "stations": []
         },
         "桃園市": {
-          "rain": "14.0",
+          "rain": "15.0",
           "stations": [
             {
               "id": "C0C63",
@@ -1058,7 +925,7 @@
           ]
         },
         "連江縣": {
-          "rain": "10.0",
+          "rain": "10.5",
           "stations": [
             {
               "id": "CAW01",
@@ -1070,5 +937,7 @@
       }
     }
   },
-  "errors": {}
+  "errors": {
+    "最近1小時": "HTTPSConnectionPool(host='www.cwa.gov.tw', port=443): Read timed out. (read timeout=20)"
+  }
 }
