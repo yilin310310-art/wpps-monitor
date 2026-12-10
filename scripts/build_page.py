@@ -481,13 +481,18 @@ async function downloadAsImage() {{
   clone.querySelectorAll('table').forEach(el => {{
     rightEdge = Math.max(rightEdge, Math.ceil(el.getBoundingClientRect().width) + 24);
   }});
-  const fullWidth = rightEdge + 32;
+  // 先用比內容寬很多的畫布完整畫出來（多留600px緩衝），
+  // 再依截圖當下實際量到的內容寬度裁切，避免不同電腦排版差異造成右側被切掉
+  const BUFFER = 600;
+  const measuredWidth = rightEdge + 32;
+  const fullWidth = measuredWidth + BUFFER;
   const fullHeight = clone.scrollHeight + 8;
   clone.style.width = fullWidth + 'px';
   const scale = Math.min(2, 16000 / fullWidth);
+  let realWidth = fullWidth;
 
   try {{
-    const canvas = await html2canvas(clone, {{
+    const canvas0 = await html2canvas(clone, {{
       backgroundColor: '#f5f6f8',
       scale: scale,
       useCORS: true,
@@ -495,7 +500,23 @@ async function downloadAsImage() {{
       height: fullHeight,
       windowWidth: fullWidth,
       windowHeight: fullHeight,
+      onclone: (doc) => {{
+        const c = doc.getElementById('capture-area-clone');
+        if (!c) return;
+        let w = 0;
+        c.querySelectorAll('table').forEach(t => {{
+          const card = t.closest('.block-card') || t;
+          w = Math.max(w, card.offsetLeft + card.offsetWidth, t.offsetLeft + t.offsetWidth);
+        }});
+        c.querySelectorAll('.blocks-row').forEach(r => {{ w = Math.max(w, r.scrollWidth); }});
+        if (w > 0) realWidth = Math.max(measuredWidth, w + 32);
+      }},
     }});
+    const cropW = Math.min(canvas0.width, Math.ceil(realWidth * scale));
+    const canvas = document.createElement('canvas');
+    canvas.width = cropW;
+    canvas.height = canvas0.height;
+    canvas.getContext('2d').drawImage(canvas0, 0, 0);
     const link = document.createElement('a');
     const ts = new Date().toISOString().slice(0, 19).replace(/[-:T]/g, '');
     const activeTab = document.querySelector('.event-tab.active');
