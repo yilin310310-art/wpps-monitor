@@ -50,7 +50,7 @@
 </div>
 <div id="capture-area">
 <h1>颱風/豪雨事件 雨量預報歷次報次比對</h1>
-<p class="muted">產生時間：2026-12-10 13:40:33（每10分鐘自動更新，資料來源：交通部中央氣象署）</p>
+<p class="muted">產生時間：2026-12-10 13:50:37（每10分鐘自動更新，資料來源：交通部中央氣象署）</p>
 <div class="legend">
   <span style="background:#e9edf2;">灰底表頭 = 首筆快照</span>
   <span style="background:#d6e8ff;">藍底表頭 = 新一報</span>
@@ -100924,6 +100924,13 @@ async function downloadAsImage() {
   });
   document.body.appendChild(clone);
 
+  // 被收合隱藏的「相同報次」欄位不會出現在圖片裡，截圖前直接從複製品移除，
+  // 避免上千個隱藏格拖慢 html2canvas，也避免它們干擾寬度計算
+  clone.querySelectorAll('[data-grp]').forEach(el => {
+    if (el.style.display === 'none') el.remove();
+  });
+  clone.querySelectorAll('.dup-toggle').forEach(el => { el.remove(); });
+
   // 截圖用的複製品沒有捲動環境，sticky定位在這裡會失控（跑到最右邊、擠壓其他欄寬），
   // 截圖前先把它們改成普通定位，只影響這份複製品，不影響原本網頁的捲動效果
   clone.querySelectorAll('.sticky-col').forEach(el => {
@@ -100933,13 +100940,21 @@ async function downloadAsImage() {
 
   // 強制瀏覽器重新計算版面，確保接下來讀到的是展開後的真實寬高
   void clone.offsetHeight;
-  const fullWidth = clone.scrollWidth;
-  const fullHeight = clone.scrollHeight;
+  // 寬度取「內容實際最右緣」與 scrollWidth 的較大值，再多留邊距，
+  // 避免不同電腦字體寬度不同而把最右邊的觀測雨量欄切掉
+  let rightEdge = Math.max(clone.scrollWidth, Math.ceil(clone.getBoundingClientRect().width));
+  clone.querySelectorAll('table').forEach(el => {
+    rightEdge = Math.max(rightEdge, Math.ceil(el.getBoundingClientRect().width) + 24);
+  });
+  const fullWidth = rightEdge + 32;
+  const fullHeight = clone.scrollHeight + 8;
+  clone.style.width = fullWidth + 'px';
+  const scale = Math.min(2, 16000 / fullWidth);
 
   try {
     const canvas = await html2canvas(clone, {
       backgroundColor: '#f5f6f8',
-      scale: 2,
+      scale: scale,
       useCORS: true,
       width: fullWidth,
       height: fullHeight,
