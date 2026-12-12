@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-13 00:20:30",
+  "fetched_at": "2026-12-13 00:30:40",
   "durations": {
     "最近1小時": {
       "period": {
-        "updatetime": "2026/12/13 00:16:12",
+        "updatetime": "2026/12/13 00:27:11",
         "timefrom": "2026/12/12 23:00",
         "timeto": "2026/12/13 00:00"
       },
       "counties": {
         "基隆市": {
-          "rain": "1.0",
+          "rain": "0.5",
           "stations": [
             {
               "id": "46695",
@@ -135,103 +135,50 @@
     },
     "本日累積": {
       "period": {
-        "updatetime": "2026/12/13 00:07:10",
+        "updatetime": "2026/12/13 00:20:24",
         "timefrom": "2026/12/13 00:00",
         "timeto": "2026/12/13 00:00"
       },
       "counties": {
         "基隆市": {
-          "rain": "52.5",
-          "stations": [
-            {
-              "id": "C0B05",
-              "name": "八斗子",
-              "location": "基隆市中正區漁港1街9號(八斗子安檢所樓頂)"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "新北市": {
-          "rain": "124.0",
-          "stations": [
-            {
-              "id": "O1AH3",
-              "name": "吉林國小",
-              "location": "新北市貢寮區吉林里內寮街55號 - 第1河川分署"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "臺北市": {
-          "rain": "41.0",
-          "stations": [
-            {
-              "id": "A1AD1",
-              "name": "擎天崗",
-              "location": "臺北市士林區陽明山國家公園擎天崗觀景臺南方200公尺 - 北市府大地工程處"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "桃園市": {
-          "rain": "4.0",
-          "stations": [
-            {
-              "id": "C0C80",
-              "name": "四稜",
-              "location": "桃園市復興區四稜段6地號"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "新竹市": {
           "rain": null,
           "stations": []
         },
         "新竹縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "81D63",
-              "name": "尖石國小",
-              "location": "新竹縣尖石鄉嘉樂村6鄰7號 - 農村水保署"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "苗栗縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C0E82",
-              "name": "獅潭",
-              "location": "苗栗縣獅潭鄉(公所圖書館)"
-            },
-            {
-              "id": "C0E85",
-              "name": "大河",
-              "location": "苗栗縣三灣鄉大河村48號(大河派出所)"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "臺中市": {
-          "rain": "16.5",
-          "stations": [
-            {
-              "id": "C0FB1",
-              "name": "出雲山苗圃",
-              "location": "臺中市和平區橫流溪段41地號"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "彰化縣": {
           "rain": null,
           "stations": []
         },
         "南投縣": {
-          "rain": "1.0",
-          "stations": [
-            {
-              "id": "C0I54",
-              "name": "奇萊稜線",
-              "location": "南投縣仁愛鄉奇萊稜線指標6.4K處(奇萊山屋附近)"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "雲林縣": {
           "rain": null,
@@ -250,99 +197,42 @@
           "stations": []
         },
         "高雄市": {
-          "rain": "1.0",
-          "stations": [
-            {
-              "id": "01V04",
-              "name": "六龜(4)",
-              "location": "高雄市六龜區光復路40號 - 第7河川分署"
-            },
-            {
-              "id": "46810",
-              "name": "東沙島",
-              "location": "高雄市旗津區東沙52號"
-            },
-            {
-              "id": "C1V17",
-              "name": "排雲",
-              "location": "高雄市桃源區(排雲山莊往南峰方向1.5K)"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "屏東縣": {
-          "rain": "8.5",
-          "stations": [
-            {
-              "id": "C0R83",
-              "name": "高士",
-              "location": "屏東縣牡丹鄉高士社區進水廠水塔頂"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "宜蘭縣": {
-          "rain": "184.5",
-          "stations": [
-            {
-              "id": "B2U99",
-              "name": "畜試東區分所",
-              "location": "宜蘭縣五結鄉季水路28之1號"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "花蓮縣": {
-          "rain": "7.5",
-          "stations": [
-            {
-              "id": "C0TA4",
-              "name": "秀林",
-              "location": "花蓮縣秀林鄉和平村"
-            },
-            {
-              "id": "C2TB9",
-              "name": "長橋",
-              "location": "花蓮縣鳳林鎮長橋里農會地5-12號"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "臺東縣": {
-          "rain": "36.5",
-          "stations": [
-            {
-              "id": "C0S90",
-              "name": "蘭嶼高中",
-              "location": "臺東縣蘭嶼鄉椰油村37號(蘭嶼高中內)"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "澎湖縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C0W20",
-              "name": "湖西",
-              "location": "澎湖縣湖西鄉摩西分海風景區"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "金門縣": {
           "rain": null,
           "stations": []
         },
         "連江縣": {
-          "rain": "7.0",
-          "stations": [
-            {
-              "id": "CAW01",
-              "name": "東引",
-              "location": "連江縣東引鄉(東引機場候機室旁)"
-            }
-          ]
+          "rain": null,
+          "stations": []
         }
       }
     },
     "2日累積": {
       "period": {
-        "updatetime": "2026/12/13 00:07:10",
+        "updatetime": "2026/12/13 00:20:24",
         "timefrom": "2026/12/12 00:00",
         "timeto": "2026/12/13 00:00"
       },
@@ -549,7 +439,7 @@
     },
     "3日累積": {
       "period": {
-        "updatetime": "2026/12/13 00:07:10",
+        "updatetime": "2026/12/13 00:27:11",
         "timefrom": "2026/12/11 00:00",
         "timeto": "2026/12/13 00:00"
       },
@@ -795,7 +685,7 @@
     },
     "4日累積": {
       "period": {
-        "updatetime": "2026/12/13 00:17:25",
+        "updatetime": "2026/12/13 00:27:11",
         "timefrom": "2026/12/10 00:00",
         "timeto": "2026/12/13 00:00"
       },
@@ -1033,7 +923,7 @@
     },
     "5日累積": {
       "period": {
-        "updatetime": "2026/12/13 00:17:25",
+        "updatetime": "2026/12/13 00:27:11",
         "timefrom": "2026/12/09 00:00",
         "timeto": "2026/12/13 00:00"
       },
