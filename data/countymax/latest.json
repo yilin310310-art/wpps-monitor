@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-22 00:50:44",
+  "fetched_at": "2026-12-22 01:00:42",
   "durations": {
     "最近1小時": {
       "period": {
-        "updatetime": "2026/12/22 00:41:15",
+        "updatetime": "2026/12/22 00:57:11",
         "timefrom": "2026/12/21 23:00",
         "timeto": "2026/12/22 00:00"
       },
@@ -13,190 +13,12 @@
           "stations": []
         },
         "新北市": {
-          "rain": "1.0",
+          "rain": "1.5",
           "stations": [
-            {
-              "id": "C0A89",
-              "name": "雙溪",
-              "location": "新北市雙溪區雙溪里(社區活動中心旁花圃)"
-            },
             {
               "id": "C2A88",
               "name": "福隆",
               "location": "新北市貢寮區東北角海岸國家風景管理處之福隆遊客中心後方"
-            }
-          ]
-        },
-        "臺北市": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "46691",
-              "name": "鞍部",
-              "location": "臺北市北投區陽明山竹子湖路111號"
-            },
-            {
-              "id": "A1AD1",
-              "name": "擎天崗",
-              "location": "臺北市士林區陽明山國家公園擎天崗觀景臺南方200公尺 - 北市府大地工程處"
-            }
-          ]
-        },
-        "桃園市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹縣": {
-          "rain": null,
-          "stations": []
-        },
-        "苗栗縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺中市": {
-          "rain": null,
-          "stations": []
-        },
-        "彰化縣": {
-          "rain": null,
-          "stations": []
-        },
-        "南投縣": {
-          "rain": null,
-          "stations": []
-        },
-        "雲林縣": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義市": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺南市": {
-          "rain": null,
-          "stations": []
-        },
-        "高雄市": {
-          "rain": "2.0",
-          "stations": [
-            {
-              "id": "46902",
-              "name": "南沙島",
-              "location": "高雄市旗津區819號(太平島)"
-            }
-          ]
-        },
-        "屏東縣": {
-          "rain": null,
-          "stations": []
-        },
-        "宜蘭縣": {
-          "rain": "2.0",
-          "stations": [
-            {
-              "id": "01U45",
-              "name": "樟林",
-              "location": "宜蘭縣南澳鄉金洋村(村辦公室) - 第1河川分署"
-            },
-            {
-              "id": "C2UC3",
-              "name": "金洋",
-              "location": "宜蘭縣南澳鄉金洋村"
-            }
-          ]
-        },
-        "花蓮縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C0Z22",
-              "name": "和平林道",
-              "location": "花蓮縣秀林鄉臺電公司東部發電廠碧海機組廠區(入管制哨7K處)"
-            },
-            {
-              "id": "C0TA4",
-              "name": "秀林",
-              "location": "花蓮縣秀林鄉和平村"
-            }
-          ]
-        },
-        "臺東縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C0SD4",
-              "name": "牛頭山",
-              "location": "臺東縣綠島鄉"
-            }
-          ]
-        },
-        "澎湖縣": {
-          "rain": null,
-          "stations": []
-        },
-        "金門縣": {
-          "rain": null,
-          "stations": []
-        },
-        "連江縣": {
-          "rain": null,
-          "stations": []
-        }
-      }
-    },
-    "本日累積": {
-      "period": {
-        "updatetime": "2026/12/22 00:41:15",
-        "timefrom": "2026/12/22 00:00",
-        "timeto": "2026/12/22 00:00"
-      },
-      "counties": {
-        "基隆市": {
-          "rain": null,
-          "stations": []
-        },
-        "新北市": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "81AH9",
-              "name": "信賢派出所",
-              "location": "新北市烏來區信褔11號 - 農村水保署"
-            },
-            {
-              "id": "C0A57",
-              "name": "桶後",
-              "location": "新北市烏來區后桶街49號孝義里5K-6K"
-            },
-            {
-              "id": "C0A97",
-              "name": "三貂角",
-              "location": "新北市貢寮區(三貂角燈塔旁)"
-            },
-            {
-              "id": "C2A56",
-              "name": "福山",
-              "location": "新北市烏來區福山里李茂岸八號(福山國小旁)"
-            },
-            {
-              "id": "C2A88",
-              "name": "福隆",
-              "location": "新北市貢寮區東北角海岸國家風景管理處之福隆遊客中心後方"
-            },
-            {
-              "id": "C1AK5",
-              "name": "八煙",
-              "location": "新北市金山區臺2甲線8.9K"
             }
           ]
         },
@@ -274,17 +96,12 @@
           "stations": []
         },
         "宜蘭縣": {
-          "rain": "1.0",
+          "rain": "2.0",
           "stations": [
             {
               "id": "01U45",
               "name": "樟林",
               "location": "宜蘭縣南澳鄉金洋村(村辦公室) - 第1河川分署"
-            },
-            {
-              "id": "01U79",
-              "name": "清水",
-              "location": "宜蘭縣大同鄉三星路八段501巷156號之1(清水地熱發電廠) - 第1河川分署"
             },
             {
               "id": "C2UC3",
@@ -315,9 +132,135 @@
         }
       }
     },
+    "本日累積": {
+      "period": {
+        "updatetime": "2026/12/22 00:57:11",
+        "timefrom": "2026/12/22 00:00",
+        "timeto": "2026/12/22 00:00"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": "1.5",
+          "stations": [
+            {
+              "id": "C2A88",
+              "name": "福隆",
+              "location": "新北市貢寮區東北角海岸國家風景管理處之福隆遊客中心後方"
+            }
+          ]
+        },
+        "臺北市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "46691",
+              "name": "鞍部",
+              "location": "臺北市北投區陽明山竹子湖路111號"
+            },
+            {
+              "id": "A1AD1",
+              "name": "擎天崗",
+              "location": "臺北市士林區陽明山國家公園擎天崗觀景臺南方200公尺 - 北市府大地工程處"
+            }
+          ]
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "46810",
+              "name": "東沙島",
+              "location": "高雄市旗津區東沙52號"
+            }
+          ]
+        },
+        "屏東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "宜蘭縣": {
+          "rain": "2.0",
+          "stations": [
+            {
+              "id": "01U45",
+              "name": "樟林",
+              "location": "宜蘭縣南澳鄉金洋村(村辦公室) - 第1河川分署"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
     "2日累積": {
       "period": {
-        "updatetime": "2026/12/22 00:41:15",
+        "updatetime": "2026/12/22 00:57:11",
         "timefrom": "2026/12/21 00:00",
         "timeto": "2026/12/22 00:00"
       },
@@ -333,7 +276,7 @@
           ]
         },
         "新北市": {
-          "rain": "4.5",
+          "rain": "5.0",
           "stations": [
             {
               "id": "C0AH9",
@@ -485,7 +428,7 @@
           ]
         },
         "宜蘭縣": {
-          "rain": "12.5",
+          "rain": "13.0",
           "stations": [
             {
               "id": "C2UC3",
@@ -530,7 +473,7 @@
     },
     "3日累積": {
       "period": {
-        "updatetime": "2026/12/22 00:47:11",
+        "updatetime": "2026/12/22 00:57:11",
         "timefrom": "2026/12/20 00:00",
         "timeto": "2026/12/22 00:00"
       },
@@ -764,7 +707,7 @@
     },
     "4日累積": {
       "period": {
-        "updatetime": "2026/12/22 00:47:11",
+        "updatetime": "2026/12/22 00:57:11",
         "timefrom": "2026/12/19 00:00",
         "timeto": "2026/12/22 00:00"
       },
@@ -993,7 +936,7 @@
     },
     "5日累積": {
       "period": {
-        "updatetime": "2026/12/22 00:47:11",
+        "updatetime": "2026/12/22 00:57:11",
         "timefrom": "2026/12/18 00:00",
         "timeto": "2026/12/22 00:00"
       },
