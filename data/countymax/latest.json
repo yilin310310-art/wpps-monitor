@@ -1,11 +1,164 @@
 {
-  "fetched_at": "2026-12-23 00:40:48",
+  "fetched_at": "2026-12-23 00:50:42",
   "durations": {
     "最近1小時": {
       "period": {
-        "updatetime": "2026/12/23 00:27:11",
-        "timefrom": "2026/12/22 23:20",
-        "timeto": "2026/12/23 00:20"
+        "updatetime": "2026/12/23 00:47:15",
+        "timefrom": "2026/12/22 23:40",
+        "timeto": "2026/12/23 00:40"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": null,
+          "stations": []
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "46755",
+              "name": "玉山",
+              "location": "南投縣信義鄉玉山北峰1號"
+            }
+          ]
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": "2.0",
+          "stations": [
+            {
+              "id": "CAP04",
+              "name": "國一N361K",
+              "location": "高雄市仁武區國道1號北向361.65K"
+            }
+          ]
+        },
+        "屏東縣": {
+          "rain": "3.0",
+          "stations": [
+            {
+              "id": "C0R72",
+              "name": "旭海",
+              "location": "屏東縣牡丹鄉(旭海大草原步道旁)"
+            },
+            {
+              "id": "C0R76",
+              "name": "南仁湖",
+              "location": "屏東縣滿州鄉南仁湖步道4K處山頂觀測站旁"
+            },
+            {
+              "id": "C0R79",
+              "name": "九棚",
+              "location": "屏東縣滿州鄉九棚中科院基地"
+            }
+          ]
+        },
+        "宜蘭縣": {
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0U95",
+              "name": "鶯子嶺",
+              "location": "宜蘭縣頭城鎮(鶯子嶺通信站區內)"
+            },
+            {
+              "id": "C2UC3",
+              "name": "金洋",
+              "location": "宜蘭縣南澳鄉金洋村"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": "1.0",
+          "stations": [
+            {
+              "id": "C0T9H",
+              "name": "加路蘭山",
+              "location": "花蓮縣豐濱鄉臨海段776-4地號(加路蘭山營區)"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": "3.0",
+          "stations": [
+            {
+              "id": "C0S73",
+              "name": "綠島",
+              "location": "臺東縣綠島鄉"
+            },
+            {
+              "id": "C0SD4",
+              "name": "牛頭山",
+              "location": "臺東縣綠島鄉"
+            }
+          ]
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "本日累積": {
+      "period": {
+        "updatetime": "2026/12/23 00:39:11",
+        "timefrom": "2026/12/23 00:00",
+        "timeto": "2026/12/23 00:30"
       },
       "counties": {
         "基隆市": {
@@ -71,194 +224,12 @@
           "stations": []
         },
         "高雄市": {
-          "rain": "1.0",
+          "rain": "1.5",
           "stations": [
             {
-              "id": "C0V69",
-              "name": "鼓山",
-              "location": "高雄市鼓山區臨海一路61-1號(鼓山消防分隊)"
-            },
-            {
-              "id": "C0V72",
-              "name": "林園",
-              "location": "高雄市林園區林園北路179號(林園區公所)"
-            },
-            {
-              "id": "C1V19",
-              "name": "南天池",
-              "location": "高雄市桃源區(長青祠旁之步道步行約50分鐘)"
-            },
-            {
-              "id": "CAP07",
-              "name": "高雄燈塔",
-              "location": "高雄市旗津區旗下巷34號"
-            }
-          ]
-        },
-        "屏東縣": {
-          "rain": "3.5",
-          "stations": [
-            {
-              "id": "C0R76",
-              "name": "南仁湖",
-              "location": "屏東縣滿州鄉南仁湖步道4K處山頂觀測站旁"
-            }
-          ]
-        },
-        "宜蘭縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "C0U77",
-              "name": "南澳",
-              "location": "宜蘭縣南澳鄉(南澳地震站)"
-            },
-            {
-              "id": "C0U95",
-              "name": "鶯子嶺",
-              "location": "宜蘭縣頭城鎮(鶯子嶺通信站區內)"
-            },
-            {
-              "id": "C0UA6",
-              "name": "樟樹山",
-              "location": "宜蘭縣南澳鄉武塔村樟樹山附近山區"
-            },
-            {
-              "id": "C1U93",
-              "name": "粉鳥林",
-              "location": "宜蘭縣蘇澳鎮東澳路69號(粉鳥林安檢所樓頂)"
-            },
-            {
-              "id": "C0UB8",
-              "name": "翠峰林道6K",
-              "location": "宜蘭縣大同鄉平元段15地號"
-            },
-            {
-              "id": "C0UB9",
-              "name": "太平山莊",
-              "location": "宜蘭縣大同鄉太平山段10地號"
-            }
-          ]
-        },
-        "花蓮縣": {
-          "rain": "1.0",
-          "stations": [
-            {
-              "id": "C0T9H",
-              "name": "加路蘭山",
-              "location": "花蓮縣豐濱鄉臨海段776-4地號(加路蘭山營區)"
-            },
-            {
-              "id": "C0Z22",
-              "name": "和平林道",
-              "location": "花蓮縣秀林鄉臺電公司東部發電廠碧海機組廠區(入管制哨7K處)"
-            }
-          ]
-        },
-        "臺東縣": {
-          "rain": "3.5",
-          "stations": [
-            {
-              "id": "C0S73",
-              "name": "綠島",
-              "location": "臺東縣綠島鄉"
-            },
-            {
-              "id": "C0SD4",
-              "name": "牛頭山",
-              "location": "臺東縣綠島鄉"
-            }
-          ]
-        },
-        "澎湖縣": {
-          "rain": null,
-          "stations": []
-        },
-        "金門縣": {
-          "rain": null,
-          "stations": []
-        },
-        "連江縣": {
-          "rain": null,
-          "stations": []
-        }
-      }
-    },
-    "本日累積": {
-      "period": {
-        "updatetime": "2026/12/23 00:27:11",
-        "timefrom": "2026/12/23 00:00",
-        "timeto": "2026/12/23 00:20"
-      },
-      "counties": {
-        "基隆市": {
-          "rain": null,
-          "stations": []
-        },
-        "新北市": {
-          "rain": null,
-          "stations": []
-        },
-        "臺北市": {
-          "rain": null,
-          "stations": []
-        },
-        "桃園市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹縣": {
-          "rain": null,
-          "stations": []
-        },
-        "苗栗縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺中市": {
-          "rain": null,
-          "stations": []
-        },
-        "彰化縣": {
-          "rain": null,
-          "stations": []
-        },
-        "南投縣": {
-          "rain": null,
-          "stations": []
-        },
-        "雲林縣": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義市": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺南市": {
-          "rain": null,
-          "stations": []
-        },
-        "高雄市": {
-          "rain": "1.0",
-          "stations": [
-            {
-              "id": "C0V69",
-              "name": "鼓山",
-              "location": "高雄市鼓山區臨海一路61-1號(鼓山消防分隊)"
-            },
-            {
-              "id": "CAP07",
-              "name": "高雄燈塔",
-              "location": "高雄市旗津區旗下巷34號"
+              "id": "CAP04",
+              "name": "國一N361K",
+              "location": "高雄市仁武區國道1號北向361.65K"
             }
           ]
         },
@@ -283,22 +254,17 @@
           ]
         },
         "花蓮縣": {
-          "rain": "0.5",
+          "rain": "1.0",
           "stations": [
             {
               "id": "C0T9H",
               "name": "加路蘭山",
               "location": "花蓮縣豐濱鄉臨海段776-4地號(加路蘭山營區)"
-            },
-            {
-              "id": "C0TA4",
-              "name": "秀林",
-              "location": "花蓮縣秀林鄉和平村"
             }
           ]
         },
         "臺東縣": {
-          "rain": "1.0",
+          "rain": "1.5",
           "stations": [
             {
               "id": "C0S73",
@@ -323,9 +289,9 @@
     },
     "2日累積": {
       "period": {
-        "updatetime": "2026/12/23 00:36:28",
+        "updatetime": "2026/12/23 00:47:15",
         "timefrom": "2026/12/22 00:00",
-        "timeto": "2026/12/23 00:30"
+        "timeto": "2026/12/23 00:40"
       },
       "counties": {
         "基隆市": {
@@ -437,11 +403,16 @@
               "id": "46810",
               "name": "東沙島",
               "location": "高雄市旗津區東沙52號"
+            },
+            {
+              "id": "CAP04",
+              "name": "國一N361K",
+              "location": "高雄市仁武區國道1號北向361.65K"
             }
           ]
         },
         "屏東縣": {
-          "rain": "16.5",
+          "rain": "17.0",
           "stations": [
             {
               "id": "C0R76",
@@ -496,9 +467,9 @@
     },
     "3日累積": {
       "period": {
-        "updatetime": "2026/12/23 00:36:28",
+        "updatetime": "2026/12/23 00:47:15",
         "timefrom": "2026/12/21 00:00",
-        "timeto": "2026/12/23 00:30"
+        "timeto": "2026/12/23 00:40"
       },
       "counties": {
         "基隆市": {
@@ -644,7 +615,7 @@
           ]
         },
         "屏東縣": {
-          "rain": "17.0",
+          "rain": "17.5",
           "stations": [
             {
               "id": "C0R76",
@@ -699,9 +670,9 @@
     },
     "4日累積": {
       "period": {
-        "updatetime": "2026/12/23 00:36:28",
+        "updatetime": "2026/12/23 00:47:15",
         "timefrom": "2026/12/20 00:00",
-        "timeto": "2026/12/23 00:30"
+        "timeto": "2026/12/23 00:40"
       },
       "counties": {
         "基隆市": {
@@ -860,7 +831,7 @@
           ]
         },
         "屏東縣": {
-          "rain": "27.5",
+          "rain": "28.0",
           "stations": [
             {
               "id": "C0R76",
@@ -933,9 +904,9 @@
     },
     "5日累積": {
       "period": {
-        "updatetime": "2026/12/23 00:36:28",
+        "updatetime": "2026/12/23 00:47:15",
         "timefrom": "2026/12/19 00:00",
-        "timeto": "2026/12/23 00:30"
+        "timeto": "2026/12/23 00:40"
       },
       "counties": {
         "基隆市": {
@@ -1089,7 +1060,7 @@
           ]
         },
         "屏東縣": {
-          "rain": "54.5",
+          "rain": "55.0",
           "stations": [
             {
               "id": "C0R76",
@@ -1119,17 +1090,12 @@
           ]
         },
         "臺東縣": {
-          "rain": "106.0",
+          "rain": "106.5",
           "stations": [
             {
               "id": "46762",
               "name": "蘭嶼",
               "location": "臺東縣蘭嶼鄉紅頭村2號"
-            },
-            {
-              "id": "C0SD3",
-              "name": "東清國小",
-              "location": "臺東縣蘭嶼鄉東清村1鄰東清1號"
             }
           ]
         },
