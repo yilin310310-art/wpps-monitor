@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28 00:10:33",
+  "fetched_at": "2026-12-28 00:20:46",
   "durations": {
     "最近1小時": {
       "period": {
@@ -140,9 +140,9 @@
     },
     "本日累積": {
       "period": {
-        "updatetime": "2026/12/27 23:57:11",
-        "timefrom": "2026/12/27 00:00",
-        "timeto": "2026/12/27 23:00"
+        "updatetime": "2026/12/28 00:16:14",
+        "timefrom": "2026/12/28 00:00",
+        "timeto": "2026/12/28 00:00"
       },
       "counties": {
         "基隆市": {
@@ -150,175 +150,67 @@
           "stations": []
         },
         "新北市": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "46688",
-              "name": "新北",
-              "location": "新北市新店區莒光路29號"
-            },
-            {
-              "id": "C1A9N",
-              "name": "四十份",
-              "location": "新北市新店區北宜公路(文山事業區4林班)"
-            },
-            {
-              "id": "L1A79",
-              "name": "翡翠",
-              "location": "新北市新店區新烏路三段43號 - 翡翠水庫"
-            },
-            {
-              "id": "L1A82",
-              "name": "十三股",
-              "location": "新北市石碇區永安里 - 翡翠水庫"
-            },
-            {
-              "id": "C2AK4",
-              "name": "漁光",
-              "location": "新北市坪林區漁光里"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "臺北市": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "A1AD2",
-              "name": "竹子湖",
-              "location": "臺北市北投區竹子湖產業道路3K+200(青菜園餐廳附近) - 北市府大地工程處"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "桃園市": {
-          "rain": "2.0",
-          "stations": [
-            {
-              "id": "CAC04",
-              "name": "拉拉山",
-              "location": "桃園市復興區塔曼山登山口前大型水塔附近"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "新竹市": {
           "rain": null,
           "stations": []
         },
         "新竹縣": {
-          "rain": "1.5",
-          "stations": [
-            {
-              "id": "C0D75",
-              "name": "樂山林道6k",
-              "location": "新竹縣五峰鄉檜山段33地號"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "苗栗縣": {
-          "rain": "1.5",
-          "stations": [
-            {
-              "id": "C0E96",
-              "name": "觀霧分站",
-              "location": "苗栗縣泰安鄉觀霧段55-1地號"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "臺中市": {
-          "rain": "5.5",
-          "stations": [
-            {
-              "id": "C0FA8",
-              "name": "小雪山天池",
-              "location": "臺中市和平區小雪山段3地號"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "彰化縣": {
           "rain": null,
           "stations": []
         },
         "南投縣": {
-          "rain": "7.0",
-          "stations": [
-            {
-              "id": "C0I48",
-              "name": "梅峰",
-              "location": "南投縣仁愛鄉大同村仁和路215號(梅峰農場)"
-            },
-            {
-              "id": "C0H9Z",
-              "name": "鹿林山",
-              "location": "南投縣信義鄉神木段132地號"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "雲林縣": {
-          "rain": "3.0",
-          "stations": [
-            {
-              "id": "01J97",
-              "name": "草嶺(2)",
-              "location": "雲林縣古坑鄉草嶺村(永利賓館) - 第4河川分署"
-            },
-            {
-              "id": "C2K61",
-              "name": "草嶺石壁",
-              "location": "雲林縣古坑鄉草嶺村石壁70號"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "嘉義市": {
-          "rain": "1.0",
-          "stations": [
-            {
-              "id": "G2L02",
-              "name": "農試嘉義分所",
-              "location": "嘉義市東區民權路2號"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "嘉義縣": {
-          "rain": "4.0",
-          "stations": [
-            {
-              "id": "C2M9E",
-              "name": "陳厝寮",
-              "location": "嘉義縣民雄鄉民雄鄉三興村"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "臺南市": {
-          "rain": "4.0",
-          "stations": [
-            {
-              "id": "C2O93",
-              "name": "玉井",
-              "location": "臺南市玉井區台灣糖業公司玉井糖廠"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "高雄市": {
-          "rain": "20.5",
-          "stations": [
-            {
-              "id": "C1V19",
-              "name": "南天池",
-              "location": "高雄市桃源區(長青祠旁之步道步行約50分鐘)"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "屏東縣": {
-          "rain": "2.0",
-          "stations": [
-            {
-              "id": "C0R68",
-              "name": "佳樂水",
-              "location": "屏東縣滿州鄉(佳樂水風景區)"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "宜蘭縣": {
-          "rain": "13.5",
+          "rain": "0.5",
           "stations": [
             {
               "id": "C0U71",
@@ -328,24 +220,18 @@
           ]
         },
         "花蓮縣": {
-          "rain": "11.0",
+          "rain": "0.5",
           "stations": [
             {
-              "id": "C0TC2",
-              "name": "光復林道16K",
-              "location": "花蓮縣萬榮鄉馬太鞍段113地號"
+              "id": "C0TA4",
+              "name": "秀林",
+              "location": "花蓮縣秀林鄉和平村"
             }
           ]
         },
         "臺東縣": {
-          "rain": "5.0",
-          "stations": [
-            {
-              "id": "C1SA5",
-              "name": "利嘉林道",
-              "location": "臺東縣卑南鄉利嘉林道17K處"
-            }
-          ]
+          "rain": null,
+          "stations": []
         },
         "澎湖縣": {
           "rain": null,
@@ -363,9 +249,9 @@
     },
     "2日累積": {
       "period": {
-        "updatetime": "2026/12/28 00:07:11",
+        "updatetime": "2026/12/28 00:17:27",
         "timefrom": "2026/12/27 00:00",
-        "timeto": "2026/12/28 00:00"
+        "timeto": "2026/12/28 00:10"
       },
       "counties": {
         "基隆市": {
@@ -541,7 +427,7 @@
           ]
         },
         "宜蘭縣": {
-          "rain": "13.5",
+          "rain": "14.0",
           "stations": [
             {
               "id": "C0U71",
@@ -586,9 +472,9 @@
     },
     "3日累積": {
       "period": {
-        "updatetime": "2026/12/28 00:07:11",
+        "updatetime": "2026/12/28 00:17:27",
         "timefrom": "2026/12/26 00:00",
-        "timeto": "2026/12/28 00:00"
+        "timeto": "2026/12/28 00:10"
       },
       "counties": {
         "基隆市": {
@@ -838,9 +724,9 @@
     },
     "4日累積": {
       "period": {
-        "updatetime": "2026/12/28 00:07:11",
+        "updatetime": "2026/12/28 00:17:27",
         "timefrom": "2026/12/25 00:00",
-        "timeto": "2026/12/28 00:00"
+        "timeto": "2026/12/28 00:10"
       },
       "counties": {
         "基隆市": {
@@ -1086,9 +972,9 @@
     },
     "5日累積": {
       "period": {
-        "updatetime": "2026/12/28 00:07:11",
+        "updatetime": "2026/12/28 00:17:27",
         "timefrom": "2026/12/24 00:00",
-        "timeto": "2026/12/28 00:00"
+        "timeto": "2026/12/28 00:10"
       },
       "counties": {
         "基隆市": {
