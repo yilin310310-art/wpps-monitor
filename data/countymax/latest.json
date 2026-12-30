@@ -1,9 +1,118 @@
 {
-  "fetched_at": "2026-12-31 01:10:32",
+  "fetched_at": "2026-12-31 01:20:33",
   "durations": {
     "最近1小時": {
       "period": {
-        "updatetime": "2026/12/31 01:08:35",
+        "updatetime": "2026/12/31 01:17:10",
+        "timefrom": "2026/12/31 00:10",
+        "timeto": "2026/12/31 01:10"
+      },
+      "counties": {
+        "基隆市": {
+          "rain": null,
+          "stations": []
+        },
+        "新北市": {
+          "rain": null,
+          "stations": []
+        },
+        "臺北市": {
+          "rain": null,
+          "stations": []
+        },
+        "桃園市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹市": {
+          "rain": null,
+          "stations": []
+        },
+        "新竹縣": {
+          "rain": null,
+          "stations": []
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺中市": {
+          "rain": null,
+          "stations": []
+        },
+        "彰化縣": {
+          "rain": null,
+          "stations": []
+        },
+        "南投縣": {
+          "rain": null,
+          "stations": []
+        },
+        "雲林縣": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義市": {
+          "rain": null,
+          "stations": []
+        },
+        "嘉義縣": {
+          "rain": null,
+          "stations": []
+        },
+        "臺南市": {
+          "rain": null,
+          "stations": []
+        },
+        "高雄市": {
+          "rain": null,
+          "stations": []
+        },
+        "屏東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "宜蘭縣": {
+          "rain": "1.5",
+          "stations": [
+            {
+              "id": "C0UA6",
+              "name": "樟樹山",
+              "location": "宜蘭縣南澳鄉武塔村樟樹山附近山區"
+            }
+          ]
+        },
+        "花蓮縣": {
+          "rain": "3.0",
+          "stations": [
+            {
+              "id": "C0TA3",
+              "name": "鹽寮",
+              "location": "花蓮縣壽豐鄉鹽寮村"
+            }
+          ]
+        },
+        "臺東縣": {
+          "rain": null,
+          "stations": []
+        },
+        "澎湖縣": {
+          "rain": null,
+          "stations": []
+        },
+        "金門縣": {
+          "rain": null,
+          "stations": []
+        },
+        "連江縣": {
+          "rain": null,
+          "stations": []
+        }
+      }
+    },
+    "本日累積": {
+      "period": {
+        "updatetime": "2026/12/31 01:09:11",
         "timefrom": "2026/12/31 00:00",
         "timeto": "2026/12/31 01:00"
       },
@@ -122,131 +231,11 @@
         }
       }
     },
-    "本日累積": {
-      "period": {
-        "updatetime": "2026/12/31 00:56:15",
-        "timefrom": "2026/12/31 00:00",
-        "timeto": "2026/12/31 00:30"
-      },
-      "counties": {
-        "基隆市": {
-          "rain": null,
-          "stations": []
-        },
-        "新北市": {
-          "rain": null,
-          "stations": []
-        },
-        "臺北市": {
-          "rain": null,
-          "stations": []
-        },
-        "桃園市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹市": {
-          "rain": null,
-          "stations": []
-        },
-        "新竹縣": {
-          "rain": null,
-          "stations": []
-        },
-        "苗栗縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺中市": {
-          "rain": null,
-          "stations": []
-        },
-        "彰化縣": {
-          "rain": null,
-          "stations": []
-        },
-        "南投縣": {
-          "rain": null,
-          "stations": []
-        },
-        "雲林縣": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義市": {
-          "rain": null,
-          "stations": []
-        },
-        "嘉義縣": {
-          "rain": null,
-          "stations": []
-        },
-        "臺南市": {
-          "rain": null,
-          "stations": []
-        },
-        "高雄市": {
-          "rain": null,
-          "stations": []
-        },
-        "屏東縣": {
-          "rain": null,
-          "stations": []
-        },
-        "宜蘭縣": {
-          "rain": "1.0",
-          "stations": [
-            {
-              "id": "C1U85",
-              "name": "觀音海岸",
-              "location": "宜蘭縣南澳鄉(和平事業區91林班)"
-            }
-          ]
-        },
-        "花蓮縣": {
-          "rain": "2.5",
-          "stations": [
-            {
-              "id": "C0Z27",
-              "name": "蕃薯寮",
-              "location": "花蓮縣壽豐鄉水璉村蕃薯寮牛山段607地號"
-            },
-            {
-              "id": "C0TA3",
-              "name": "鹽寮",
-              "location": "花蓮縣壽豐鄉鹽寮村"
-            }
-          ]
-        },
-        "臺東縣": {
-          "rain": "1.0",
-          "stations": [
-            {
-              "id": "01S27",
-              "name": "樟原(1)",
-              "location": "臺東縣長濱鄉樟原村三間南溪5號(南溪國小後) - 第8河川分署"
-            }
-          ]
-        },
-        "澎湖縣": {
-          "rain": null,
-          "stations": []
-        },
-        "金門縣": {
-          "rain": null,
-          "stations": []
-        },
-        "連江縣": {
-          "rain": null,
-          "stations": []
-        }
-      }
-    },
     "2日累積": {
       "period": {
-        "updatetime": "2026/12/31 00:56:15",
+        "updatetime": "2026/12/31 01:17:10",
         "timefrom": "2026/12/30 00:00",
-        "timeto": "2026/12/31 00:30"
+        "timeto": "2026/12/31 01:10"
       },
       "counties": {
         "基隆市": {
@@ -610,9 +599,9 @@
     },
     "3日累積": {
       "period": {
-        "updatetime": "2026/12/31 00:56:15",
+        "updatetime": "2026/12/31 01:17:10",
         "timefrom": "2026/12/29 00:00",
-        "timeto": "2026/12/31 00:30"
+        "timeto": "2026/12/31 01:10"
       },
       "counties": {
         "基隆市": {
@@ -874,9 +863,9 @@
     },
     "4日累積": {
       "period": {
-        "updatetime": "2026/12/31 00:56:15",
+        "updatetime": "2026/12/31 01:17:10",
         "timefrom": "2026/12/28 00:00",
-        "timeto": "2026/12/31 00:30"
+        "timeto": "2026/12/31 01:10"
       },
       "counties": {
         "基隆市": {
@@ -1128,9 +1117,9 @@
     },
     "5日累積": {
       "period": {
-        "updatetime": "2026/12/31 00:56:15",
+        "updatetime": "2026/12/31 01:17:10",
         "timefrom": "2026/12/27 00:00",
-        "timeto": "2026/12/31 00:30"
+        "timeto": "2026/12/31 01:10"
       },
       "counties": {
         "基隆市": {
