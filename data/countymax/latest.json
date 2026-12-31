@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-31 13:00:50",
+  "fetched_at": "2026-12-31 13:10:29",
   "durations": {
     "最近1小時": {
       "period": {
-        "updatetime": "2026/12/31 12:57:12",
-        "timefrom": "2026/12/31 11:00",
-        "timeto": "2026/12/31 12:00"
+        "updatetime": "2026/12/31 13:08:36",
+        "timefrom": "2026/12/31 12:00",
+        "timeto": "2026/12/31 13:00"
       },
       "counties": {
         "基隆市": {
@@ -47,8 +47,14 @@
           "stations": []
         },
         "彰化縣": {
-          "rain": null,
-          "stations": []
+          "rain": "0.5",
+          "stations": [
+            {
+              "id": "C0G94",
+              "name": "竹塘",
+              "location": "彰化縣竹塘鄉東陽路二段123號(長安國小)"
+            }
+          ]
         },
         "南投縣": {
           "rain": null,
@@ -89,7 +95,7 @@
           "stations": []
         },
         "花蓮縣": {
-          "rain": "3.5",
+          "rain": "3.0",
           "stations": [
             {
               "id": "C0Z19",
@@ -117,14 +123,8 @@
           "stations": []
         },
         "連江縣": {
-          "rain": "0.5",
-          "stations": [
-            {
-              "id": "46799",
-              "name": "馬祖",
-              "location": "連江縣南竿鄉四維村6鄰88號"
-            }
-          ]
+          "rain": null,
+          "stations": []
         }
       }
     },
