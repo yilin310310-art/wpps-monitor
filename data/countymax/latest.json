@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2027-01-02 14:00:42",
+  "fetched_at": "2027-01-02 14:10:33",
   "durations": {
     "最近1小時": {
       "period": {
-        "updatetime": "2027/01/02 13:56:31",
-        "timefrom": "2027/01/02 12:50",
-        "timeto": "2027/01/02 13:50"
+        "updatetime": "2027/01/02 14:08:36",
+        "timefrom": "2027/01/02 13:00",
+        "timeto": "2027/01/02 14:00"
       },
       "counties": {
         "基隆市": {
@@ -35,18 +35,18 @@
           "stations": []
         },
         "新竹縣": {
-          "rain": null,
-          "stations": []
-        },
-        "苗栗縣": {
           "rain": "0.5",
           "stations": [
             {
-              "id": "CAE06",
-              "name": "國三N119K",
-              "location": "苗栗縣竹南鎮國道3號北向119.203K"
+              "id": "C1D40",
+              "name": "鳥嘴山",
+              "location": "新竹縣尖石鄉(新樂村復興礦場)"
             }
           ]
+        },
+        "苗栗縣": {
+          "rain": null,
+          "stations": []
         },
         "臺中市": {
           "rain": null,
